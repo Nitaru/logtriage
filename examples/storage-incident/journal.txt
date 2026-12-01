@@ -1,0 +1,1285 @@
+2026-11-20T02:00:00+04:00 db1 postgres[3471]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:00:01+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:00:07+04:00 db1 CRON[9313]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:00:08+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:00:10+04:00 db1 sshd[2486]: Accepted publickey for deploy from 10.0.4.21 port 58056 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:00:17+04:00 db1 CRON[3028]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:00:19+04:00 db1 node_exporter[3181]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:00:26+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:00:31+04:00 db1 node_exporter[3961]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:00:35+04:00 db1 postgres[2596]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:00:37+04:00 db1 CRON[4374]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:00:54+04:00 db1 postgres[5911]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:00:57+04:00 db1 sshd[2341]: Accepted publickey for deploy from 10.0.4.21 port 58822 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:01:02+04:00 db1 node_exporter[9111]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:01:10+04:00 db1 sshd[2199]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:01:22+04:00 db1 systemd[1]: Started session-7909.scope - Session 7909 of User deploy.
+2026-11-20T02:01:24+04:00 db1 node_exporter[6140]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:01:30+04:00 db1 systemd[1]: Started session-8474.scope - Session 8474 of User deploy.
+2026-11-20T02:01:32+04:00 db1 sshd[8767]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:01:33+04:00 db1 sshd[8301]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:01:40+04:00 db1 postgres[1369]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:01:46+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:01:47+04:00 db1 sshd[5709]: Accepted publickey for deploy from 10.0.4.21 port 44238 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:01:53+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:02:02+04:00 db1 sshd[3243]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:02:11+04:00 db1 sshd[7804]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:02:18+04:00 db1 sshd[3472]: Accepted publickey for deploy from 10.0.4.21 port 42719 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:02:21+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:02:22+04:00 db1 systemd[1]: Started session-3987.scope - Session 3987 of User deploy.
+2026-11-20T02:02:27+04:00 db1 CRON[3386]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:02:36+04:00 db1 postgres[6220]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:02:45+04:00 db1 CRON[8481]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:02:54+04:00 db1 systemd[1]: Started session-7560.scope - Session 7560 of User deploy.
+2026-11-20T02:02:58+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:03:01+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:03:02+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:03:05+04:00 db1 node_exporter[2662]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:03:06+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:03:09+04:00 db1 sshd[6691]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:03:15+04:00 db1 systemd[1]: Started session-3012.scope - Session 3012 of User deploy.
+2026-11-20T02:03:23+04:00 db1 systemd[1]: Started session-8870.scope - Session 8870 of User deploy.
+2026-11-20T02:03:28+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:03:34+04:00 db1 sshd[8841]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:03:43+04:00 db1 CRON[4362]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:03:49+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:03:58+04:00 db1 sshd[2491]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:04:07+04:00 db1 postgres[3736]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:04:11+04:00 db1 node_exporter[9873]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:04:17+04:00 db1 sshd[4197]: Accepted publickey for deploy from 10.0.4.21 port 47844 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:04:24+04:00 db1 sshd[4275]: Accepted publickey for deploy from 10.0.4.21 port 56961 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:04:32+04:00 db1 postgres[1474]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:04:37+04:00 db1 systemd[1]: Started session-5246.scope - Session 5246 of User deploy.
+2026-11-20T02:04:43+04:00 db1 systemd[1]: Started session-6726.scope - Session 6726 of User deploy.
+2026-11-20T02:04:45+04:00 db1 sshd[2673]: Accepted publickey for deploy from 10.0.4.21 port 47433 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:04:53+04:00 db1 sshd[6533]: Accepted publickey for deploy from 10.0.4.21 port 46696 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:05:01+04:00 db1 CRON[8855]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:05:03+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:05:11+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:05:15+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:05:16+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:05:24+04:00 db1 postgres[3554]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:05:33+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:05:35+04:00 db1 node_exporter[3281]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:05:39+04:00 db1 sshd[1458]: Accepted publickey for deploy from 10.0.4.21 port 48252 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:05:43+04:00 db1 sshd[9211]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:05:49+04:00 db1 sshd[9918]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:05:52+04:00 db1 CRON[6796]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:06:10+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:06:11+04:00 db1 systemd[1]: Started session-4000.scope - Session 4000 of User deploy.
+2026-11-20T02:06:12+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:06:20+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:06:29+04:00 db1 node_exporter[8905]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:06:38+04:00 db1 CRON[5071]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:06:43+04:00 db1 CRON[2601]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:06:51+04:00 db1 node_exporter[1456]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:06:59+04:00 db1 postgres[9282]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:07:08+04:00 db1 sshd[5541]: Accepted publickey for deploy from 10.0.4.21 port 54822 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:07:17+04:00 db1 node_exporter[8832]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:07:21+04:00 db1 node_exporter[5253]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:07:25+04:00 db1 systemd[1]: Started session-3246.scope - Session 3246 of User deploy.
+2026-11-20T02:07:29+04:00 db1 sshd[8017]: Accepted publickey for deploy from 10.0.4.21 port 42396 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:07:33+04:00 db1 sshd[3004]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:07:39+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:07:47+04:00 db1 sshd[2542]: Accepted publickey for deploy from 10.0.4.21 port 53050 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:07:55+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:08:02+04:00 db1 node_exporter[7616]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:08:09+04:00 db1 sshd[6842]: Accepted publickey for deploy from 10.0.4.21 port 50437 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:08:11+04:00 db1 postgres[1319]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:08:20+04:00 db1 systemd[1]: Started session-8216.scope - Session 8216 of User deploy.
+2026-11-20T02:08:27+04:00 db1 postgres[9477]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:08:36+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:08:38+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:08:39+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:08:46+04:00 db1 sshd[7651]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:08:55+04:00 db1 node_exporter[9103]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:08:57+04:00 db1 sshd[1942]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:09:04+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:09:06+04:00 db1 sshd[2372]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:09:10+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:09:18+04:00 db1 CRON[6556]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:09:25+04:00 db1 sshd[3117]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:09:34+04:00 db1 sshd[2793]: Accepted publickey for deploy from 10.0.4.21 port 45290 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:09:39+04:00 db1 CRON[3967]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:09:44+04:00 db1 sshd[9701]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:09:49+04:00 db1 systemd[1]: Started session-9193.scope - Session 9193 of User deploy.
+2026-11-20T02:09:54+04:00 db1 postgres[1297]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:09:55+04:00 db1 CRON[1302]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:10:04+04:00 db1 sshd[9425]: Accepted publickey for deploy from 10.0.4.21 port 55556 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:10:08+04:00 db1 systemd[1]: Started session-2741.scope - Session 2741 of User deploy.
+2026-11-20T02:10:16+04:00 db1 node_exporter[7440]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:10:21+04:00 db1 sshd[4761]: Accepted publickey for deploy from 10.0.4.21 port 51229 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:10:25+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:10:26+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:10:37+04:00 db1 sshd[1741]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:10:40+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:10:41+04:00 db1 sshd[6966]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:10:50+04:00 db1 postgres[5005]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:10:55+04:00 db1 sshd[6842]: Accepted publickey for deploy from 10.0.4.21 port 45995 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:10:56+04:00 db1 postgres[7252]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:11:04+04:00 db1 sshd[9237]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:11:08+04:00 db1 node_exporter[1081]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:11:13+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:11:19+04:00 db1 sshd[2384]: Accepted publickey for deploy from 10.0.4.21 port 59188 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:11:28+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:11:36+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:11:37+04:00 db1 node_exporter[8032]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:11:40+04:00 db1 node_exporter[9263]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:11:41+04:00 db1 sshd[2394]: Accepted publickey for deploy from 10.0.4.21 port 41021 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:11:42+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:11:49+04:00 db1 systemd[1]: Started session-1831.scope - Session 1831 of User deploy.
+2026-11-20T02:11:58+04:00 db1 sshd[9016]: Accepted publickey for deploy from 10.0.4.21 port 48643 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:11:59+04:00 db1 systemd[1]: Started session-2148.scope - Session 2148 of User deploy.
+2026-11-20T02:12:08+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:12:16+04:00 db1 sshd[2219]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:12:20+04:00 db1 sshd[4780]: Accepted publickey for deploy from 10.0.4.21 port 55084 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:12:33+04:00 db1 CRON[4248]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:12:36+04:00 db1 postgres[5160]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:12:39+04:00 db1 CRON[8903]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:12:47+04:00 db1 sshd[2630]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:12:55+04:00 db1 sshd[9462]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:13:03+04:00 db1 systemd[1]: Started session-8640.scope - Session 8640 of User deploy.
+2026-11-20T02:13:12+04:00 db1 sshd[6106]: Accepted publickey for deploy from 10.0.4.21 port 42813 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:13:20+04:00 db1 CRON[5744]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:13:22+04:00 db1 node_exporter[8363]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:13:29+04:00 db1 sshd[4452]: Accepted publickey for deploy from 10.0.4.21 port 42444 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:13:31+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:13:37+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:13:39+04:00 db1 postgres[4790]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:13:48+04:00 db1 systemd[1]: Started session-8385.scope - Session 8385 of User deploy.
+2026-11-20T02:13:53+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:14:00+04:00 db1 postgres[2980]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:14:01+04:00 db1 postgres[6542]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:14:03+04:00 db1 sshd[1192]: Accepted publickey for deploy from 10.0.4.21 port 49497 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:14:08+04:00 db1 postgres[2064]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:14:15+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:14:20+04:00 db1 CRON[5597]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:14:21+04:00 db1 sshd[3439]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:14:30+04:00 db1 postgres[8008]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:14:37+04:00 db1 node_exporter[9998]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:14:39+04:00 db1 CRON[7731]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:14:42+04:00 db1 sshd[8955]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:14:51+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:14:58+04:00 db1 postgres[5616]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:15:03+04:00 db1 sshd[7655]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:15:08+04:00 db1 systemd[1]: Started session-7461.scope - Session 7461 of User deploy.
+2026-11-20T02:15:11+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:15:20+04:00 db1 systemd[1]: Started session-4604.scope - Session 4604 of User deploy.
+2026-11-20T02:15:26+04:00 db1 systemd[1]: Started session-8002.scope - Session 8002 of User deploy.
+2026-11-20T02:15:35+04:00 db1 sshd[4999]: Accepted publickey for deploy from 10.0.4.21 port 42972 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:15:38+04:00 db1 postgres[2492]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:15:42+04:00 db1 postgres[5232]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:15:46+04:00 db1 CRON[7763]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:15:53+04:00 db1 node_exporter[4440]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:15:58+04:00 db1 postgres[2016]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:16:03+04:00 db1 postgres[3062]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:16:12+04:00 db1 sshd[2517]: Accepted publickey for deploy from 10.0.4.21 port 48880 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:16:23+04:00 db1 sshd[1357]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:16:32+04:00 db1 CRON[2198]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:16:41+04:00 db1 systemd[1]: Started session-8355.scope - Session 8355 of User deploy.
+2026-11-20T02:16:43+04:00 db1 sshd[3529]: Accepted publickey for deploy from 10.0.4.21 port 44982 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:16:52+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:17:01+04:00 db1 CRON[1022]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:17:05+04:00 db1 CRON[5977]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:17:10+04:00 db1 node_exporter[8166]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:17:12+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:17:17+04:00 db1 CRON[9806]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:17:25+04:00 db1 sshd[6183]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:17:33+04:00 db1 node_exporter[4846]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:17:37+04:00 db1 CRON[7747]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:17:38+04:00 db1 CRON[4180]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:17:45+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:17:52+04:00 db1 postgres[4715]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:17:53+04:00 db1 postgres[7890]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:18:00+04:00 db1 sshd[1110]: Accepted publickey for deploy from 10.0.4.21 port 49571 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:18:09+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:18:13+04:00 db1 sshd[4177]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:18:21+04:00 db1 sshd[5342]: Accepted publickey for deploy from 10.0.4.21 port 49664 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:18:23+04:00 db1 systemd[1]: Started session-4068.scope - Session 4068 of User deploy.
+2026-11-20T02:18:35+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:18:36+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:18:42+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:18:48+04:00 db1 sshd[4039]: Accepted publickey for deploy from 10.0.4.21 port 57196 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:18:56+04:00 db1 CRON[6108]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:19:02+04:00 db1 postgres[8248]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:19:04+04:00 db1 CRON[2281]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:19:06+04:00 db1 postgres[7884]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:19:15+04:00 db1 sshd[7228]: Accepted publickey for deploy from 10.0.4.21 port 51686 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:19:28+04:00 db1 sshd[7106]: Accepted publickey for deploy from 10.0.4.21 port 57744 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:19:36+04:00 db1 sshd[6297]: Accepted publickey for deploy from 10.0.4.21 port 51935 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:19:44+04:00 db1 CRON[7730]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:19:51+04:00 db1 CRON[7153]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:19:59+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:20:03+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:20:08+04:00 db1 postgres[1714]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:20:14+04:00 db1 sshd[5872]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:20:16+04:00 db1 CRON[4831]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:20:24+04:00 db1 systemd[1]: Started session-7332.scope - Session 7332 of User deploy.
+2026-11-20T02:20:31+04:00 db1 systemd[1]: Started session-3174.scope - Session 3174 of User deploy.
+2026-11-20T02:20:34+04:00 db1 CRON[5969]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:20:38+04:00 db1 postgres[6235]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:20:44+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:20:51+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:20:53+04:00 db1 CRON[8892]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:21:02+04:00 db1 postgres[3632]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:21:04+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:21:08+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:21:16+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:21:23+04:00 db1 systemd[1]: Started session-4849.scope - Session 4849 of User deploy.
+2026-11-20T02:21:25+04:00 db1 sshd[5813]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:21:30+04:00 db1 postgres[5162]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:21:34+04:00 db1 systemd[1]: Started session-5053.scope - Session 5053 of User deploy.
+2026-11-20T02:21:38+04:00 db1 sshd[3512]: Accepted publickey for deploy from 10.0.4.21 port 49219 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:21:42+04:00 db1 postgres[2061]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:21:47+04:00 db1 sshd[9312]: Accepted publickey for deploy from 10.0.4.21 port 57246 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:21:51+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:21:53+04:00 db1 CRON[8778]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:22:01+04:00 db1 postgres[1661]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:22:05+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:22:09+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:22:12+04:00 db1 systemd[1]: Started session-5258.scope - Session 5258 of User deploy.
+2026-11-20T02:22:14+04:00 db1 postgres[4565]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:22:20+04:00 db1 postgres[3316]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:22:24+04:00 db1 sshd[1626]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:22:28+04:00 db1 CRON[6361]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:22:34+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:22:38+04:00 db1 CRON[9120]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:22:46+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:22:53+04:00 db1 node_exporter[3532]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:22:55+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:23:02+04:00 db1 sshd[6039]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:23:03+04:00 db1 sshd[6852]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:23:10+04:00 db1 CRON[6960]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:23:24+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:23:29+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:23:38+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:23:44+04:00 db1 node_exporter[3812]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:23:50+04:00 db1 sshd[3651]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:23:53+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:24:01+04:00 db1 sshd[5941]: Accepted publickey for deploy from 10.0.4.21 port 44150 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:24:02+04:00 db1 systemd[1]: Started session-6153.scope - Session 6153 of User deploy.
+2026-11-20T02:24:09+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:24:16+04:00 db1 sshd[8748]: Accepted publickey for deploy from 10.0.4.21 port 45995 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:24:20+04:00 db1 CRON[7549]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:24:26+04:00 db1 sshd[4155]: Accepted publickey for deploy from 10.0.4.21 port 41346 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:24:35+04:00 db1 CRON[6311]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:24:42+04:00 db1 systemd[1]: Started session-6017.scope - Session 6017 of User deploy.
+2026-11-20T02:24:47+04:00 db1 sshd[7975]: Accepted publickey for deploy from 10.0.4.21 port 52753 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:24:53+04:00 db1 systemd[1]: Started session-9250.scope - Session 9250 of User deploy.
+2026-11-20T02:24:56+04:00 db1 CRON[1057]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:25:04+04:00 db1 sshd[8320]: Accepted publickey for deploy from 10.0.4.21 port 55017 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:25:07+04:00 db1 systemd[1]: Started session-7559.scope - Session 7559 of User deploy.
+2026-11-20T02:25:09+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:25:15+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:25:24+04:00 db1 CRON[1666]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:25:26+04:00 db1 postgres[9380]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:25:27+04:00 db1 node_exporter[7190]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:25:28+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:25:31+04:00 db1 systemd[1]: Started session-5716.scope - Session 5716 of User deploy.
+2026-11-20T02:25:35+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:25:38+04:00 db1 postgres[5505]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:25:41+04:00 db1 sshd[9228]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:25:45+04:00 db1 sshd[9290]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:25:51+04:00 db1 postgres[1603]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:26:02+04:00 db1 node_exporter[1795]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:26:10+04:00 db1 node_exporter[9543]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:26:12+04:00 db1 sshd[9776]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:26:18+04:00 db1 sshd[7156]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:26:21+04:00 db1 postgres[6420]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:26:29+04:00 db1 sshd[3895]: Accepted publickey for deploy from 10.0.4.21 port 41582 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:26:34+04:00 db1 node_exporter[5155]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:26:40+04:00 db1 CRON[1553]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:26:43+04:00 db1 sshd[8081]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:26:52+04:00 db1 postgres[1782]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:27:00+04:00 db1 sshd[1746]: Accepted publickey for deploy from 10.0.4.21 port 40730 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:27:01+04:00 db1 CRON[6815]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:27:03+04:00 db1 node_exporter[6851]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:27:10+04:00 db1 sshd[7000]: Accepted publickey for deploy from 10.0.4.21 port 55561 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:27:13+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:27:16+04:00 db1 systemd[1]: Started session-2569.scope - Session 2569 of User deploy.
+2026-11-20T02:27:19+04:00 db1 sshd[7585]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:27:20+04:00 db1 CRON[6739]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:27:28+04:00 db1 node_exporter[9074]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:27:31+04:00 db1 CRON[1720]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:27:40+04:00 db1 CRON[7651]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:27:44+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:27:45+04:00 db1 node_exporter[4231]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:27:52+04:00 db1 sshd[9491]: Accepted publickey for deploy from 10.0.4.21 port 59925 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:28:06+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:28:14+04:00 db1 node_exporter[1104]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:28:21+04:00 db1 systemd[1]: Started session-2318.scope - Session 2318 of User deploy.
+2026-11-20T02:28:24+04:00 db1 sshd[2724]: Accepted publickey for deploy from 10.0.4.21 port 48566 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:28:28+04:00 db1 CRON[3019]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:28:33+04:00 db1 CRON[5357]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:28:40+04:00 db1 node_exporter[5346]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:28:44+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:28:47+04:00 db1 sshd[4868]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:28:50+04:00 db1 postgres[4144]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:28:56+04:00 db1 sshd[7216]: Accepted publickey for deploy from 10.0.4.21 port 57575 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:29:04+04:00 db1 systemd[1]: Started session-9693.scope - Session 9693 of User deploy.
+2026-11-20T02:29:10+04:00 db1 sshd[7415]: Accepted publickey for deploy from 10.0.4.21 port 59180 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:29:12+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:29:13+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:29:19+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:29:20+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:29:21+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:29:30+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:29:34+04:00 db1 sshd[4328]: Accepted publickey for deploy from 10.0.4.21 port 43669 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:29:35+04:00 db1 CRON[2433]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:29:43+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:29:47+04:00 db1 sshd[6228]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:29:54+04:00 db1 sshd[1342]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:29:59+04:00 db1 sshd[1793]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:30:05+04:00 db1 node_exporter[8800]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:30:15+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:30:16+04:00 db1 node_exporter[4548]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:30:21+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:30:30+04:00 db1 sshd[5724]: Accepted publickey for deploy from 10.0.4.21 port 41768 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:30:31+04:00 db1 postgres[9041]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:30:39+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:30:45+04:00 db1 node_exporter[5269]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:30:48+04:00 db1 sshd[4517]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:30:56+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:31:04+04:00 db1 node_exporter[2713]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:31:10+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:31:16+04:00 db1 sshd[5312]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:31:25+04:00 db1 node_exporter[3803]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:31:29+04:00 db1 systemd[1]: Started session-3078.scope - Session 3078 of User deploy.
+2026-11-20T02:31:30+04:00 db1 postgres[6352]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:31:33+04:00 db1 systemd[1]: Started session-6297.scope - Session 6297 of User deploy.
+2026-11-20T02:31:41+04:00 db1 systemd[1]: Started session-5214.scope - Session 5214 of User deploy.
+2026-11-20T02:31:45+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:31:49+04:00 db1 node_exporter[4138]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:31:54+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:32:00+04:00 db1 node_exporter[6711]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:32:04+04:00 db1 postgres[4101]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:32:06+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:32:13+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:32:20+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:32:27+04:00 db1 systemd[1]: Started session-1555.scope - Session 1555 of User deploy.
+2026-11-20T02:32:39+04:00 db1 systemd[1]: Started session-1362.scope - Session 1362 of User deploy.
+2026-11-20T02:32:55+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:33:02+04:00 db1 postgres[5256]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:33:09+04:00 db1 sshd[7555]: Accepted publickey for deploy from 10.0.4.21 port 45126 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:33:21+04:00 db1 CRON[7368]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:33:23+04:00 db1 CRON[5116]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:33:27+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:33:33+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:33:37+04:00 db1 systemd[1]: Started session-9391.scope - Session 9391 of User deploy.
+2026-11-20T02:33:43+04:00 db1 node_exporter[6617]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:33:51+04:00 db1 sshd[4011]: Accepted publickey for deploy from 10.0.4.21 port 52861 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:34:00+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:34:05+04:00 db1 sshd[7256]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:34:06+04:00 db1 CRON[2231]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:34:13+04:00 db1 postgres[5344]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:34:17+04:00 db1 sshd[7561]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:34:24+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:34:32+04:00 db1 node_exporter[4702]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:34:47+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:34:51+04:00 db1 sshd[7162]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:34:58+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:35:03+04:00 db1 postgres[5013]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:35:09+04:00 db1 systemd[1]: Started session-8944.scope - Session 8944 of User deploy.
+2026-11-20T02:35:11+04:00 db1 postgres[3502]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:35:18+04:00 db1 CRON[2397]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:35:24+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:35:25+04:00 db1 CRON[4436]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:35:30+04:00 db1 sshd[2663]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:35:33+04:00 db1 sshd[4041]: Accepted publickey for deploy from 10.0.4.21 port 54809 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:35:39+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:35:48+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:35:53+04:00 db1 sshd[9101]: Accepted publickey for deploy from 10.0.4.21 port 46982 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:36:02+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:36:11+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:36:15+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:36:24+04:00 db1 CRON[8935]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:36:27+04:00 db1 systemd[1]: Started session-5039.scope - Session 5039 of User deploy.
+2026-11-20T02:36:30+04:00 db1 node_exporter[1108]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:36:36+04:00 db1 systemd[1]: Started session-9152.scope - Session 9152 of User deploy.
+2026-11-20T02:36:44+04:00 db1 postgres[7976]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:36:46+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:36:47+04:00 db1 CRON[6414]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:36:56+04:00 db1 systemd[1]: Started session-8940.scope - Session 8940 of User deploy.
+2026-11-20T02:36:57+04:00 db1 sshd[7809]: Accepted publickey for deploy from 10.0.4.21 port 44158 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:37:03+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:37:11+04:00 db1 node_exporter[4452]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:37:18+04:00 db1 postgres[7920]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:37:27+04:00 db1 CRON[5737]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:37:33+04:00 db1 systemd[1]: Started session-7614.scope - Session 7614 of User deploy.
+2026-11-20T02:37:42+04:00 db1 sshd[9297]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:37:46+04:00 db1 systemd[1]: Started session-2932.scope - Session 2932 of User deploy.
+2026-11-20T02:37:50+04:00 db1 postgres[5902]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:37:52+04:00 db1 CRON[7535]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:37:59+04:00 db1 node_exporter[1814]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:38:04+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:38:08+04:00 db1 systemd[1]: Started session-1985.scope - Session 1985 of User deploy.
+2026-11-20T02:38:19+04:00 db1 sshd[1646]: Accepted publickey for deploy from 10.0.4.21 port 55003 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:38:22+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:38:29+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:38:32+04:00 db1 sshd[5227]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:38:45+04:00 db1 CRON[2947]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:38:52+04:00 db1 systemd[1]: Started session-2101.scope - Session 2101 of User deploy.
+2026-11-20T02:38:59+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:39:08+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:39:12+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:39:13+04:00 db1 CRON[2993]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:39:17+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:39:18+04:00 db1 sshd[4969]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:39:21+04:00 db1 CRON[6994]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:39:23+04:00 db1 sshd[9160]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:39:28+04:00 db1 CRON[1523]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:39:29+04:00 db1 CRON[2305]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:39:34+04:00 db1 sshd[3719]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:39:35+04:00 db1 postgres[7022]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:39:43+04:00 db1 systemd[1]: Started session-3727.scope - Session 3727 of User deploy.
+2026-11-20T02:39:45+04:00 db1 postgres[3687]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:39:59+04:00 db1 sshd[5585]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:40:05+04:00 db1 CRON[3475]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:40:22+04:00 db1 CRON[6267]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:40:28+04:00 db1 sshd[3304]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:40:31+04:00 db1 sshd[9975]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:40:37+04:00 db1 node_exporter[2393]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:40:46+04:00 db1 systemd[1]: Started session-7254.scope - Session 7254 of User deploy.
+2026-11-20T02:40:50+04:00 db1 sshd[1943]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:40:58+04:00 db1 sshd[5173]: Accepted publickey for deploy from 10.0.4.21 port 59214 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:41:01+04:00 db1 node_exporter[6818]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:41:14+04:00 db1 postgres[8808]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:41:18+04:00 db1 sshd[4484]: Accepted publickey for deploy from 10.0.4.21 port 46301 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:41:20+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:41:30+04:00 db1 CRON[9081]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:41:32+04:00 db1 postgres[8592]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:41:35+04:00 db1 postgres[1497]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:41:40+04:00 db1 node_exporter[1337]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:41:41+04:00 db1 sshd[8967]: Accepted publickey for deploy from 10.0.4.21 port 59225 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:41:45+04:00 db1 sshd[5584]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:41:47+04:00 db1 systemd[1]: Started session-3144.scope - Session 3144 of User deploy.
+2026-11-20T02:41:48+04:00 db1 postgres[4293]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:41:55+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:41:56+04:00 db1 node_exporter[7056]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:42:04+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:42:06+04:00 db1 sshd[6221]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:42:10+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:42:13+04:00 db1 systemd[1]: Started session-3616.scope - Session 3616 of User deploy.
+2026-11-20T02:42:17+04:00 db1 sshd[3820]: Accepted publickey for deploy from 10.0.4.21 port 41265 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:42:22+04:00 db1 postgres[1971]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:42:23+04:00 db1 CRON[5225]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:42:31+04:00 db1 CRON[2655]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:42:37+04:00 db1 CRON[4259]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:42:45+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:42:51+04:00 db1 sshd[7390]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:42:57+04:00 db1 systemd[1]: Started session-7220.scope - Session 7220 of User deploy.
+2026-11-20T02:43:05+04:00 db1 sshd[3345]: Accepted publickey for deploy from 10.0.4.21 port 40413 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:43:13+04:00 db1 sshd[1590]: Accepted publickey for deploy from 10.0.4.21 port 45143 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:43:17+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:43:25+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:43:27+04:00 db1 systemd[1]: Started session-6566.scope - Session 6566 of User deploy.
+2026-11-20T02:43:31+04:00 db1 systemd[1]: Started session-2894.scope - Session 2894 of User deploy.
+2026-11-20T02:43:34+04:00 db1 postgres[4631]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:43:37+04:00 db1 systemd[1]: Started session-3370.scope - Session 3370 of User deploy.
+2026-11-20T02:43:40+04:00 db1 sshd[7852]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:43:44+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:43:49+04:00 db1 postgres[3749]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:43:57+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:44:05+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:44:06+04:00 db1 sshd[8822]: Accepted publickey for deploy from 10.0.4.21 port 49379 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:44:08+04:00 db1 sshd[4303]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:44:15+04:00 db1 sshd[4910]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:44:20+04:00 db1 CRON[5809]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:44:21+04:00 db1 systemd[1]: Started session-9319.scope - Session 9319 of User deploy.
+2026-11-20T02:44:30+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:44:39+04:00 db1 sshd[4044]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:44:46+04:00 db1 CRON[7700]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:44:51+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:45:00+04:00 db1 sshd[3877]: Accepted publickey for deploy from 10.0.4.21 port 46445 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:45:02+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:45:05+04:00 db1 sshd[3245]: Accepted publickey for deploy from 10.0.4.21 port 46297 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:45:10+04:00 db1 sshd[1164]: Accepted publickey for deploy from 10.0.4.21 port 42152 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:45:25+04:00 db1 postgres[5616]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:45:27+04:00 db1 CRON[7709]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:45:30+04:00 db1 sshd[5068]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:45:36+04:00 db1 CRON[3678]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:45:37+04:00 db1 postgres[9516]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:45:46+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:45:50+04:00 db1 postgres[7248]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:45:51+04:00 db1 sshd[2764]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:45:59+04:00 db1 node_exporter[1420]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:46:08+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:46:10+04:00 db1 sshd[3988]: Accepted publickey for deploy from 10.0.4.21 port 45501 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:46:12+04:00 db1 sshd[5103]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:46:13+04:00 db1 CRON[2580]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:46:18+04:00 db1 CRON[8601]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:46:22+04:00 db1 systemd[1]: Started session-2685.scope - Session 2685 of User deploy.
+2026-11-20T02:46:24+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:46:26+04:00 db1 systemd[1]: Started session-9087.scope - Session 9087 of User deploy.
+2026-11-20T02:46:35+04:00 db1 sshd[2802]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:46:41+04:00 db1 sshd[3412]: Accepted publickey for deploy from 10.0.4.21 port 58770 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:47:03+04:00 db1 CRON[6951]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:47:10+04:00 db1 sshd[6489]: Accepted publickey for deploy from 10.0.4.21 port 54273 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:47:25+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:47:32+04:00 db1 CRON[6970]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:47:41+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:47:48+04:00 db1 sshd[9270]: Accepted publickey for deploy from 10.0.4.21 port 40682 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:47:52+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:48:00+04:00 db1 CRON[1659]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:48:05+04:00 db1 sshd[9884]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:48:07+04:00 db1 sshd[2993]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:48:13+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:48:16+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:48:25+04:00 db1 sshd[2384]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:48:34+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:48:43+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:48:48+04:00 db1 sshd[4987]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:48:57+04:00 db1 sshd[8440]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:49:07+04:00 db1 systemd[1]: Started session-9978.scope - Session 9978 of User deploy.
+2026-11-20T02:49:15+04:00 db1 systemd[1]: Started session-6087.scope - Session 6087 of User deploy.
+2026-11-20T02:49:19+04:00 db1 postgres[4630]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:49:28+04:00 db1 node_exporter[7277]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:49:35+04:00 db1 CRON[6777]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:49:39+04:00 db1 postgres[6332]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:49:44+04:00 db1 sshd[4541]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:49:45+04:00 db1 CRON[3597]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:49:47+04:00 db1 postgres[8208]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:49:58+04:00 db1 node_exporter[4689]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:50:05+04:00 db1 postgres[6774]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:50:09+04:00 db1 sshd[9483]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:50:17+04:00 db1 sshd[3085]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:50:19+04:00 db1 CRON[7724]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:50:21+04:00 db1 systemd[1]: Started session-7512.scope - Session 7512 of User deploy.
+2026-11-20T02:50:31+04:00 db1 postgres[5799]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:50:38+04:00 db1 node_exporter[7299]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:50:39+04:00 db1 systemd[1]: Started session-7236.scope - Session 7236 of User deploy.
+2026-11-20T02:50:44+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:50:51+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:50:55+04:00 db1 postgres[4347]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:50:56+04:00 db1 CRON[1777]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:51:04+04:00 db1 sshd[9789]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:51:21+04:00 db1 postgres[8423]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:51:23+04:00 db1 node_exporter[4756]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:51:30+04:00 db1 postgres[9206]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:51:39+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:51:53+04:00 db1 node_exporter[2511]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:51:59+04:00 db1 postgres[7007]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:52:04+04:00 db1 node_exporter[3876]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:52:09+04:00 db1 postgres[9337]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:52:12+04:00 db1 node_exporter[5750]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:52:16+04:00 db1 node_exporter[4081]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:52:19+04:00 db1 CRON[2746]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:52:25+04:00 db1 node_exporter[1064]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:52:32+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:52:36+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:52:41+04:00 db1 node_exporter[9426]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:52:48+04:00 db1 node_exporter[9347]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:52:49+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:52:58+04:00 db1 systemd[1]: Started session-8659.scope - Session 8659 of User deploy.
+2026-11-20T02:52:59+04:00 db1 CRON[6289]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:53:03+04:00 db1 postgres[5512]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:53:04+04:00 db1 sshd[2629]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:53:06+04:00 db1 postgres[4140]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:53:13+04:00 db1 CRON[1895]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:53:20+04:00 db1 CRON[8203]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:53:24+04:00 db1 sshd[4651]: Accepted publickey for deploy from 10.0.4.21 port 41441 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:53:27+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:53:35+04:00 db1 sshd[7854]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:53:40+04:00 db1 systemd[1]: Started session-2106.scope - Session 2106 of User deploy.
+2026-11-20T02:53:47+04:00 db1 sshd[7774]: Accepted publickey for deploy from 10.0.4.21 port 50130 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:53:54+04:00 db1 systemd[1]: Started session-1367.scope - Session 1367 of User deploy.
+2026-11-20T02:53:56+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:54:03+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:54:10+04:00 db1 node_exporter[6946]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:54:16+04:00 db1 node_exporter[7317]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:54:23+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:54:29+04:00 db1 node_exporter[5013]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:54:33+04:00 db1 systemd[1]: Started session-5646.scope - Session 5646 of User deploy.
+2026-11-20T02:54:38+04:00 db1 postgres[3554]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:54:41+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:54:50+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:54:54+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:55:02+04:00 db1 sshd[8798]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:55:06+04:00 db1 sshd[8416]: Accepted publickey for deploy from 10.0.4.21 port 44290 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:55:11+04:00 db1 systemd[1]: Started session-7029.scope - Session 7029 of User deploy.
+2026-11-20T02:55:18+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:55:27+04:00 db1 sshd[7304]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:55:30+04:00 db1 sshd[1245]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:55:32+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:55:36+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:55:42+04:00 db1 node_exporter[5865]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:55:44+04:00 db1 sshd[2440]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:55:49+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:56:00+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:56:13+04:00 db1 sshd[2887]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:56:17+04:00 db1 CRON[7629]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:56:28+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:56:36+04:00 db1 node_exporter[5173]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:56:42+04:00 db1 CRON[2832]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:56:43+04:00 db1 CRON[5005]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:56:44+04:00 db1 postgres[4442]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:56:51+04:00 db1 node_exporter[2473]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:56:58+04:00 db1 systemd[1]: Started session-6575.scope - Session 6575 of User deploy.
+2026-11-20T02:57:06+04:00 db1 node_exporter[1889]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:57:13+04:00 db1 node_exporter[3091]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:57:17+04:00 db1 CRON[5279]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:57:26+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:57:31+04:00 db1 sshd[1972]: Accepted publickey for deploy from 10.0.4.21 port 45506 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:57:37+04:00 db1 postgres[7744]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:57:41+04:00 db1 sshd[3247]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:57:49+04:00 db1 systemd[1]: Started session-4897.scope - Session 4897 of User deploy.
+2026-11-20T02:57:50+04:00 db1 node_exporter[8291]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:57:56+04:00 db1 sshd[3185]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:58:00+04:00 db1 postgres[2932]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:58:07+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:58:20+04:00 db1 CRON[6906]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:58:24+04:00 db1 CRON[1988]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:58:29+04:00 db1 sshd[2811]: Accepted publickey for deploy from 10.0.4.21 port 50122 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:58:37+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T02:58:45+04:00 db1 systemd[1]: Started session-6946.scope - Session 6946 of User deploy.
+2026-11-20T02:58:48+04:00 db1 node_exporter[2176]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T02:58:49+04:00 db1 systemd[1]: Started session-8954.scope - Session 8954 of User deploy.
+2026-11-20T02:58:55+04:00 db1 sshd[2782]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:59:02+04:00 db1 systemd[1]: Started session-4109.scope - Session 4109 of User deploy.
+2026-11-20T02:59:08+04:00 db1 CRON[6886]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:59:13+04:00 db1 sshd[5030]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:59:16+04:00 db1 CRON[1414]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:59:19+04:00 db1 sshd[7027]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T02:59:28+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T02:59:40+04:00 db1 sshd[7037]: Accepted publickey for deploy from 10.0.4.21 port 44467 ssh2: ED25519 SHA256:q2B9
+2026-11-20T02:59:49+04:00 db1 postgres[5154]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T02:59:50+04:00 db1 CRON[2756]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T02:59:57+04:00 db1 CRON[4546]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:00:04+04:00 db1 systemd[1]: Started session-3580.scope - Session 3580 of User deploy.
+2026-11-20T03:00:06+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:00:09+04:00 db1 systemd[1]: Started session-7576.scope - Session 7576 of User deploy.
+2026-11-20T03:00:10+04:00 db1 systemd[1]: Started session-8854.scope - Session 8854 of User deploy.
+2026-11-20T03:00:14+04:00 db1 postgres[1045]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:00:25+04:00 db1 CRON[9431]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:00:31+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:00:34+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:00:35+04:00 db1 systemd[1]: Started session-6703.scope - Session 6703 of User deploy.
+2026-11-20T03:00:39+04:00 db1 systemd[1]: Started session-2393.scope - Session 2393 of User deploy.
+2026-11-20T03:00:45+04:00 db1 node_exporter[8544]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:00:54+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:00:56+04:00 db1 CRON[6431]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:01:04+04:00 db1 sshd[6626]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:01:05+04:00 db1 sshd[4645]: Accepted publickey for deploy from 10.0.4.21 port 54658 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:01:07+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:01:14+04:00 db1 postgres[9683]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:01:26+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:01:28+04:00 db1 sshd[5153]: Accepted publickey for deploy from 10.0.4.21 port 43111 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:01:32+04:00 db1 node_exporter[5121]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:01:36+04:00 db1 node_exporter[8506]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:01:45+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:01:50+04:00 db1 node_exporter[9310]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:01:59+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:02:08+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:02:16+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:02:23+04:00 db1 CRON[1248]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:02:27+04:00 db1 systemd[1]: Started session-5914.scope - Session 5914 of User deploy.
+2026-11-20T03:02:32+04:00 db1 postgres[3752]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:02:38+04:00 db1 CRON[5188]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:02:42+04:00 db1 postgres[9407]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:02:48+04:00 db1 systemd[1]: Started session-1712.scope - Session 1712 of User deploy.
+2026-11-20T03:02:54+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:03:00+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:03:05+04:00 db1 postgres[4164]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:03:06+04:00 db1 systemd[1]: Started session-2860.scope - Session 2860 of User deploy.
+2026-11-20T03:03:14+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:03:17+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:03:20+04:00 db1 sshd[9821]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:03:28+04:00 db1 CRON[1405]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:03:31+04:00 db1 systemd[1]: Started session-9221.scope - Session 9221 of User deploy.
+2026-11-20T03:03:32+04:00 db1 CRON[2222]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:03:39+04:00 db1 systemd[1]: Started session-3593.scope - Session 3593 of User deploy.
+2026-11-20T03:03:46+04:00 db1 sshd[9470]: Accepted publickey for deploy from 10.0.4.21 port 42486 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:03:52+04:00 db1 postgres[9655]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:03:57+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:04:00+04:00 db1 postgres[8663]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:04:09+04:00 db1 postgres[8920]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:04:13+04:00 db1 CRON[5075]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:04:14+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:04:21+04:00 db1 sshd[2040]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:04:26+04:00 db1 postgres[9653]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:04:29+04:00 db1 CRON[2560]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:04:36+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:04:40+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:04:46+04:00 db1 postgres[9337]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:04:52+04:00 db1 node_exporter[7651]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:04:53+04:00 db1 postgres[6295]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:05:02+04:00 db1 postgres[4988]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:05:08+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:05:09+04:00 db1 systemd[1]: Started session-7635.scope - Session 7635 of User deploy.
+2026-11-20T03:05:16+04:00 db1 sshd[3767]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:05:18+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:05:23+04:00 db1 node_exporter[6578]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:05:27+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:05:33+04:00 db1 systemd[1]: Started session-6848.scope - Session 6848 of User deploy.
+2026-11-20T03:05:35+04:00 db1 systemd[1]: Started session-6230.scope - Session 6230 of User deploy.
+2026-11-20T03:05:40+04:00 db1 sshd[9953]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:05:43+04:00 db1 sshd[4881]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:05:47+04:00 db1 CRON[7546]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:05:51+04:00 db1 sshd[9223]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:05:55+04:00 db1 sshd[1930]: Accepted publickey for deploy from 10.0.4.21 port 44227 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:05:56+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:06:02+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:06:07+04:00 db1 node_exporter[1245]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:06:08+04:00 db1 sshd[6268]: Accepted publickey for deploy from 10.0.4.21 port 50706 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:06:09+04:00 db1 systemd[1]: Started session-7640.scope - Session 7640 of User deploy.
+2026-11-20T03:06:15+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:06:16+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:06:23+04:00 db1 sshd[8591]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:06:24+04:00 db1 postgres[6135]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:06:31+04:00 db1 postgres[3567]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:06:32+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:06:41+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:06:48+04:00 db1 postgres[9825]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:06:57+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:07:02+04:00 db1 systemd[1]: Started session-1518.scope - Session 1518 of User deploy.
+2026-11-20T03:07:11+04:00 db1 systemd[1]: Started session-5559.scope - Session 5559 of User deploy.
+2026-11-20T03:07:20+04:00 db1 node_exporter[5488]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:07:25+04:00 db1 CRON[8794]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:07:31+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:07:33+04:00 db1 CRON[3197]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:07:34+04:00 db1 node_exporter[9222]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:07:43+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:07:49+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:07:58+04:00 db1 CRON[6747]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:08:06+04:00 db1 systemd[1]: Started session-4492.scope - Session 4492 of User deploy.
+2026-11-20T03:08:13+04:00 db1 systemd[1]: Started session-4474.scope - Session 4474 of User deploy.
+2026-11-20T03:08:14+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:08:21+04:00 db1 postgres[1982]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:08:29+04:00 db1 sshd[1340]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:08:36+04:00 db1 sshd[4790]: Accepted publickey for deploy from 10.0.4.21 port 51609 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:08:40+04:00 db1 postgres[7973]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:08:45+04:00 db1 systemd[1]: Started session-4548.scope - Session 4548 of User deploy.
+2026-11-20T03:08:48+04:00 db1 systemd[1]: Started session-5379.scope - Session 5379 of User deploy.
+2026-11-20T03:08:53+04:00 db1 sshd[2448]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:08:54+04:00 db1 systemd[1]: Started session-5091.scope - Session 5091 of User deploy.
+2026-11-20T03:09:00+04:00 db1 systemd[1]: Started session-4474.scope - Session 4474 of User deploy.
+2026-11-20T03:09:01+04:00 db1 sshd[6904]: Accepted publickey for deploy from 10.0.4.21 port 41513 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:09:09+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:09:14+04:00 db1 CRON[2827]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:09:15+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:09:24+04:00 db1 postgres[2598]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:09:42+04:00 db1 sshd[1251]: Accepted publickey for deploy from 10.0.4.21 port 41241 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:09:45+04:00 db1 node_exporter[4795]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:09:52+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:09:58+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:10:06+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:10:07+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:10:10+04:00 db1 node_exporter[9203]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:10:19+04:00 db1 postgres[9130]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:10:25+04:00 db1 sshd[4669]: Accepted publickey for deploy from 10.0.4.21 port 42372 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:10:30+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:10:35+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:10:44+04:00 db1 CRON[7686]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:10:50+04:00 db1 sshd[1173]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:10:51+04:00 db1 systemd[1]: Started session-9912.scope - Session 9912 of User deploy.
+2026-11-20T03:11:00+04:00 db1 postgres[7723]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:11:25+04:00 db1 node_exporter[5172]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:11:29+04:00 db1 sshd[2903]: Accepted publickey for deploy from 10.0.4.21 port 42844 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:11:30+04:00 db1 CRON[7648]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:11:36+04:00 db1 systemd[1]: Started session-9993.scope - Session 9993 of User deploy.
+2026-11-20T03:11:44+04:00 db1 CRON[8757]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:11:53+04:00 db1 postgres[9948]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:12:04+04:00 db1 node_exporter[5364]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:12:06+04:00 db1 node_exporter[4657]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:12:11+04:00 db1 systemd[1]: Started session-6697.scope - Session 6697 of User deploy.
+2026-11-20T03:12:19+04:00 db1 sshd[3327]: Accepted publickey for deploy from 10.0.4.21 port 42157 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:12:28+04:00 db1 postgres[9584]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:12:37+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:12:40+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:12:41+04:00 db1 postgres[7246]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:12:48+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:12:59+04:00 db1 node_exporter[9541]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:13:07+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:13:12+04:00 db1 systemd[1]: Started session-2831.scope - Session 2831 of User deploy.
+2026-11-20T03:13:20+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:13:21+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:13:30+04:00 db1 sshd[7074]: Accepted publickey for deploy from 10.0.4.21 port 57150 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:13:45+04:00 db1 sshd[1013]: Accepted publickey for deploy from 10.0.4.21 port 58695 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:13:50+04:00 db1 CRON[3923]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:13:59+04:00 db1 sshd[6308]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:14:03+04:00 db1 sshd[8177]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:14:12+04:00 db1 systemd[1]: Started session-2455.scope - Session 2455 of User deploy.
+2026-11-20T03:14:16+04:00 db1 systemd[1]: Started session-7155.scope - Session 7155 of User deploy.
+2026-11-20T03:14:17+04:00 db1 sshd[7683]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:14:22+04:00 db1 postgres[4909]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:14:25+04:00 db1 sshd[7100]: Accepted publickey for deploy from 10.0.4.21 port 42076 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:14:29+04:00 db1 postgres[2159]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:14:44+04:00 db1 systemd[1]: Started session-1419.scope - Session 1419 of User deploy.
+2026-11-20T03:14:52+04:00 db1 systemd[1]: Started session-8145.scope - Session 8145 of User deploy.
+2026-11-20T03:15:00+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:15:07+04:00 db1 systemd[1]: Started session-3216.scope - Session 3216 of User deploy.
+2026-11-20T03:15:08+04:00 db1 sshd[4280]: Accepted publickey for deploy from 10.0.4.21 port 53162 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:15:17+04:00 db1 CRON[5816]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:15:25+04:00 db1 sshd[2263]: Accepted publickey for deploy from 10.0.4.21 port 58711 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:15:26+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:15:30+04:00 db1 systemd[1]: Started session-1901.scope - Session 1901 of User deploy.
+2026-11-20T03:15:36+04:00 db1 systemd[1]: Started session-1897.scope - Session 1897 of User deploy.
+2026-11-20T03:15:43+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:15:46+04:00 db1 postgres[6477]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:15:55+04:00 db1 CRON[4049]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:16:00+04:00 db1 node_exporter[5298]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:16:16+04:00 db1 sshd[5988]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:16:28+04:00 db1 sshd[3158]: Accepted publickey for deploy from 10.0.4.21 port 41707 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:16:32+04:00 db1 node_exporter[7124]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:16:40+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:16:44+04:00 db1 systemd[1]: Started session-1838.scope - Session 1838 of User deploy.
+2026-11-20T03:16:45+04:00 db1 node_exporter[2108]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:16:51+04:00 db1 CRON[5481]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:16:59+04:00 db1 sshd[4285]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:17:00+04:00 db1 postgres[2817]: PANIC:  could not write to file "pg_wal/xlogtemp.2817": Input/output error
+2026-11-20T03:17:01+04:00 db1 systemd[1]: postgresql@16-main.service: Main process exited, code=killed, status=6/ABRT
+2026-11-20T03:17:02+04:00 db1 systemd[1]: postgresql@16-main.service: Failed with result 'signal'.
+2026-11-20T03:17:08+04:00 db1 systemd[1]: postgresql@16-main.service: Failed with result 'signal'.
+2026-11-20T03:17:11+04:00 db1 CRON[3951]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:17:13+04:00 db1 CRON[3244]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:17:14+04:00 db1 systemd[1]: postgresql@16-main.service: Failed with result 'signal'.
+2026-11-20T03:17:20+04:00 db1 systemd[1]: postgresql@16-main.service: Failed with result 'signal'.
+2026-11-20T03:17:21+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:17:24+04:00 db1 systemd[1]: Started session-4617.scope - Session 4617 of User deploy.
+2026-11-20T03:17:26+04:00 db1 systemd[1]: postgresql@16-main.service: Failed with result 'signal'.
+2026-11-20T03:17:28+04:00 db1 node_exporter[3604]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:17:32+04:00 db1 node_exporter[2652]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:17:33+04:00 db1 systemd[1]: postgresql@16-main.service: Start request repeated too quickly.
+2026-11-20T03:17:34+04:00 db1 sshd[2499]: Accepted publickey for deploy from 10.0.4.21 port 41648 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:17:41+04:00 db1 sshd[5220]: Accepted publickey for deploy from 10.0.4.21 port 54496 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:17:48+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:17:49+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:17:53+04:00 db1 postgres[3522]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:17:58+04:00 db1 postgres[9990]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:18:01+04:00 db1 sshd[7414]: Accepted publickey for deploy from 10.0.4.21 port 41079 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:18:11+04:00 db1 node_exporter[2533]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:18:19+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:18:31+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:18:40+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:18:46+04:00 db1 CRON[9135]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:18:50+04:00 db1 systemd[1]: Started session-5587.scope - Session 5587 of User deploy.
+2026-11-20T03:18:59+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:19:07+04:00 db1 sshd[4722]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:19:12+04:00 db1 CRON[2649]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:19:18+04:00 db1 sshd[3493]: Accepted publickey for deploy from 10.0.4.21 port 49831 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:19:19+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:19:27+04:00 db1 systemd[1]: Started session-5053.scope - Session 5053 of User deploy.
+2026-11-20T03:19:33+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:19:35+04:00 db1 node_exporter[8454]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:19:44+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:19:51+04:00 db1 systemd[1]: Started session-1588.scope - Session 1588 of User deploy.
+2026-11-20T03:19:52+04:00 db1 node_exporter[2592]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:20:01+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:20:03+04:00 db1 postgres[1081]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:20:08+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:20:10+04:00 db1 sshd[2918]: Accepted publickey for deploy from 10.0.4.21 port 45015 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:20:18+04:00 db1 sshd[9781]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:20:20+04:00 db1 postgres[8664]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:20:23+04:00 db1 node_exporter[1689]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:20:28+04:00 db1 postgres[4239]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:20:35+04:00 db1 node_exporter[4333]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:20:39+04:00 db1 node_exporter[9221]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:20:41+04:00 db1 CRON[2732]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:20:49+04:00 db1 sshd[4756]: Accepted publickey for deploy from 10.0.4.21 port 42852 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:20:52+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:21:04+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:21:08+04:00 db1 sshd[4990]: Accepted publickey for deploy from 10.0.4.21 port 59506 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:21:17+04:00 db1 CRON[5026]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:21:23+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:21:26+04:00 db1 sshd[6604]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:21:34+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:21:45+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:21:48+04:00 db1 postgres[3299]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:21:52+04:00 db1 sshd[6424]: Accepted publickey for deploy from 10.0.4.21 port 42191 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:21:53+04:00 db1 systemd[1]: Started session-1618.scope - Session 1618 of User deploy.
+2026-11-20T03:22:02+04:00 db1 postgres[2131]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:22:04+04:00 db1 sshd[1824]: Accepted publickey for deploy from 10.0.4.21 port 51980 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:22:11+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:22:14+04:00 db1 systemd[1]: Started session-9130.scope - Session 9130 of User deploy.
+2026-11-20T03:22:19+04:00 db1 sshd[1864]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:22:27+04:00 db1 node_exporter[2897]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:22:32+04:00 db1 sshd[4933]: Accepted publickey for deploy from 10.0.4.21 port 46488 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:22:40+04:00 db1 node_exporter[4877]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:22:59+04:00 db1 systemd[1]: Started session-1267.scope - Session 1267 of User deploy.
+2026-11-20T03:23:12+04:00 db1 systemd[1]: Started session-3389.scope - Session 3389 of User deploy.
+2026-11-20T03:23:21+04:00 db1 sshd[2361]: Accepted publickey for deploy from 10.0.4.21 port 51590 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:23:28+04:00 db1 systemd[1]: Started session-1533.scope - Session 1533 of User deploy.
+2026-11-20T03:23:34+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:23:44+04:00 db1 sshd[1680]: Accepted publickey for deploy from 10.0.4.21 port 52309 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:23:50+04:00 db1 postgres[3742]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:24:02+04:00 db1 node_exporter[4103]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:24:09+04:00 db1 node_exporter[1148]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:24:12+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:24:17+04:00 db1 postgres[2653]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:24:33+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:24:41+04:00 db1 sshd[5846]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:24:54+04:00 db1 systemd[1]: Started session-6959.scope - Session 6959 of User deploy.
+2026-11-20T03:24:55+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:25:00+04:00 db1 node_exporter[3495]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:25:08+04:00 db1 CRON[6328]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:25:11+04:00 db1 CRON[5447]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:25:15+04:00 db1 node_exporter[1764]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:25:18+04:00 db1 sshd[4960]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:25:27+04:00 db1 CRON[7892]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:25:34+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:25:40+04:00 db1 sshd[6311]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:25:48+04:00 db1 CRON[9722]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:25:51+04:00 db1 sshd[9454]: Accepted publickey for deploy from 10.0.4.21 port 42020 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:25:54+04:00 db1 sshd[9528]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:25:59+04:00 db1 CRON[5876]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:26:05+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:26:13+04:00 db1 sshd[6257]: Accepted publickey for deploy from 10.0.4.21 port 54362 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:26:20+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:26:27+04:00 db1 postgres[7316]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:26:32+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:26:42+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:26:50+04:00 db1 node_exporter[7745]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:27:04+04:00 db1 sshd[2984]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:27:12+04:00 db1 CRON[1677]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:27:17+04:00 db1 postgres[6895]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:27:21+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:27:28+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:27:31+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:27:43+04:00 db1 postgres[4043]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:27:52+04:00 db1 node_exporter[7777]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:27:55+04:00 db1 sshd[6549]: Accepted publickey for deploy from 10.0.4.21 port 42161 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:28:02+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:28:11+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:28:15+04:00 db1 node_exporter[3047]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:28:23+04:00 db1 sshd[2102]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:28:32+04:00 db1 sshd[4491]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:28:37+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:28:39+04:00 db1 postgres[1382]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:28:41+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:28:42+04:00 db1 systemd[1]: Started session-3273.scope - Session 3273 of User deploy.
+2026-11-20T03:28:47+04:00 db1 node_exporter[1968]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:28:56+04:00 db1 CRON[1648]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:29:04+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:29:09+04:00 db1 postgres[6423]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:29:13+04:00 db1 sshd[4423]: Accepted publickey for deploy from 10.0.4.21 port 49231 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:29:22+04:00 db1 CRON[4653]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:29:23+04:00 db1 node_exporter[5391]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:29:29+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:29:38+04:00 db1 sshd[1896]: Accepted publickey for deploy from 10.0.4.21 port 52168 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:29:47+04:00 db1 postgres[5124]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:29:55+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:30:03+04:00 db1 sshd[6598]: Accepted publickey for deploy from 10.0.4.21 port 46223 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:30:09+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:30:17+04:00 db1 sshd[4223]: Accepted publickey for deploy from 10.0.4.21 port 48703 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:30:21+04:00 db1 node_exporter[5853]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:30:22+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:30:29+04:00 db1 CRON[9810]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:30:38+04:00 db1 postgres[3681]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:30:44+04:00 db1 postgres[6009]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:30:45+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:30:46+04:00 db1 systemd[1]: Started session-2673.scope - Session 2673 of User deploy.
+2026-11-20T03:30:48+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:30:56+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:31:04+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:31:09+04:00 db1 node_exporter[7371]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:31:15+04:00 db1 sshd[1347]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:31:20+04:00 db1 node_exporter[8155]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:31:24+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:31:35+04:00 db1 systemd[1]: Started session-1708.scope - Session 1708 of User deploy.
+2026-11-20T03:31:44+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:31:53+04:00 db1 systemd[1]: Started session-8938.scope - Session 8938 of User deploy.
+2026-11-20T03:31:54+04:00 db1 sshd[4349]: Accepted publickey for deploy from 10.0.4.21 port 51619 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:32:01+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:32:04+04:00 db1 sshd[8209]: Accepted publickey for deploy from 10.0.4.21 port 54955 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:32:12+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:32:23+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:32:30+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:32:35+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:32:36+04:00 db1 systemd[1]: Started session-1797.scope - Session 1797 of User deploy.
+2026-11-20T03:32:40+04:00 db1 sshd[1724]: Accepted publickey for deploy from 10.0.4.21 port 58225 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:32:47+04:00 db1 sshd[1677]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:32:55+04:00 db1 CRON[8845]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:32:57+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:33:00+04:00 db1 node_exporter[6296]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:33:10+04:00 db1 node_exporter[2402]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:33:19+04:00 db1 node_exporter[2271]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:33:28+04:00 db1 sshd[8488]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:33:29+04:00 db1 node_exporter[4416]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:33:32+04:00 db1 node_exporter[8503]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:33:34+04:00 db1 sshd[8029]: Accepted publickey for deploy from 10.0.4.21 port 43617 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:33:36+04:00 db1 node_exporter[9514]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:33:38+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:33:40+04:00 db1 postgres[5489]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:33:45+04:00 db1 sshd[3421]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:33:51+04:00 db1 sshd[1113]: Accepted publickey for deploy from 10.0.4.21 port 42583 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:33:53+04:00 db1 CRON[2862]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:33:57+04:00 db1 node_exporter[7313]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:34:04+04:00 db1 sshd[2307]: Accepted publickey for deploy from 10.0.4.21 port 40706 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:34:05+04:00 db1 CRON[3212]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:34:06+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:34:11+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:34:17+04:00 db1 CRON[6315]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:34:19+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:34:27+04:00 db1 postgres[5492]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:34:34+04:00 db1 sshd[9912]: Accepted publickey for deploy from 10.0.4.21 port 51691 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:34:40+04:00 db1 CRON[4912]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:34:42+04:00 db1 node_exporter[3642]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:34:43+04:00 db1 postgres[7963]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:34:49+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:34:57+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:34:58+04:00 db1 node_exporter[5013]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:35:07+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:35:12+04:00 db1 CRON[5262]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:35:14+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:35:24+04:00 db1 CRON[2503]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:35:29+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:35:33+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:35:35+04:00 db1 postgres[2220]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:35:44+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:35:49+04:00 db1 systemd[1]: Started session-3914.scope - Session 3914 of User deploy.
+2026-11-20T03:35:54+04:00 db1 sshd[7468]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:35:57+04:00 db1 systemd[1]: Started session-2553.scope - Session 2553 of User deploy.
+2026-11-20T03:36:03+04:00 db1 postgres[4375]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:36:10+04:00 db1 sshd[2746]: Accepted publickey for deploy from 10.0.4.21 port 46844 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:36:16+04:00 db1 postgres[5549]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:36:20+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:36:25+04:00 db1 sshd[3959]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:36:28+04:00 db1 systemd[1]: Started session-2590.scope - Session 2590 of User deploy.
+2026-11-20T03:36:35+04:00 db1 sshd[2457]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:36:39+04:00 db1 CRON[2061]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:36:40+04:00 db1 sshd[3131]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:36:46+04:00 db1 node_exporter[3888]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:36:52+04:00 db1 sshd[7069]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:36:55+04:00 db1 node_exporter[2826]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:36:58+04:00 db1 sshd[7238]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:37:02+04:00 db1 sshd[4588]: Accepted publickey for deploy from 10.0.4.21 port 52588 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:37:08+04:00 db1 sshd[8729]: Accepted publickey for deploy from 10.0.4.21 port 48615 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:37:09+04:00 db1 CRON[2631]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:37:15+04:00 db1 sshd[5617]: Accepted publickey for deploy from 10.0.4.21 port 40963 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:37:23+04:00 db1 systemd[1]: Started session-8986.scope - Session 8986 of User deploy.
+2026-11-20T03:37:25+04:00 db1 systemd[1]: Started session-9063.scope - Session 9063 of User deploy.
+2026-11-20T03:37:32+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:37:35+04:00 db1 sshd[7976]: Accepted publickey for deploy from 10.0.4.21 port 54426 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:37:36+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:37:41+04:00 db1 postgres[8273]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:37:45+04:00 db1 postgres[1938]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:37:54+04:00 db1 sshd[8929]: Accepted publickey for deploy from 10.0.4.21 port 47073 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:38:01+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:38:10+04:00 db1 CRON[4927]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:38:13+04:00 db1 node_exporter[6181]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:38:15+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:38:23+04:00 db1 systemd[1]: Started session-3158.scope - Session 3158 of User deploy.
+2026-11-20T03:38:31+04:00 db1 postgres[2604]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:38:36+04:00 db1 postgres[2116]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:38:44+04:00 db1 systemd[1]: Started session-5215.scope - Session 5215 of User deploy.
+2026-11-20T03:38:53+04:00 db1 CRON[9432]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:39:01+04:00 db1 CRON[9800]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:39:09+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:39:16+04:00 db1 postgres[1684]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:39:19+04:00 db1 sshd[1256]: Accepted publickey for deploy from 10.0.4.21 port 59593 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:39:27+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:39:28+04:00 db1 sshd[8192]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:39:32+04:00 db1 sshd[6144]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:39:36+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:39:39+04:00 db1 CRON[6896]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:39:43+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:39:52+04:00 db1 systemd[1]: Started session-4477.scope - Session 4477 of User deploy.
+2026-11-20T03:39:56+04:00 db1 systemd[1]: Started session-4308.scope - Session 4308 of User deploy.
+2026-11-20T03:40:04+04:00 db1 sshd[4707]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:40:12+04:00 db1 CRON[7126]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:40:16+04:00 db1 CRON[3536]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:40:21+04:00 db1 systemd[1]: Started session-8783.scope - Session 8783 of User deploy.
+2026-11-20T03:40:34+04:00 db1 node_exporter[2974]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:40:41+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:40:44+04:00 db1 postgres[1932]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:41:00+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:41:02+04:00 db1 CRON[8136]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:41:03+04:00 db1 sshd[2155]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:41:06+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:41:17+04:00 db1 systemd[1]: Started session-4993.scope - Session 4993 of User deploy.
+2026-11-20T03:41:26+04:00 db1 postgres[9550]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:41:44+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:41:48+04:00 db1 postgres[1157]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:41:56+04:00 db1 postgres[3953]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:42:02+04:00 db1 sshd[8055]: Accepted publickey for deploy from 10.0.4.21 port 42914 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:42:06+04:00 db1 node_exporter[7702]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:42:09+04:00 db1 sshd[7075]: Accepted publickey for deploy from 10.0.4.21 port 51785 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:42:16+04:00 db1 systemd[1]: Started session-6978.scope - Session 6978 of User deploy.
+2026-11-20T03:42:20+04:00 db1 sshd[5358]: Accepted publickey for deploy from 10.0.4.21 port 43705 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:42:21+04:00 db1 node_exporter[3228]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:42:28+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:42:36+04:00 db1 postgres[9895]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:42:50+04:00 db1 CRON[3636]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:42:56+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:43:00+04:00 db1 sshd[4216]: Accepted publickey for deploy from 10.0.4.21 port 52098 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:43:05+04:00 db1 sshd[3677]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:43:13+04:00 db1 CRON[4249]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:43:24+04:00 db1 CRON[3837]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:43:28+04:00 db1 CRON[3844]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:43:31+04:00 db1 sshd[4872]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:43:32+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:43:36+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:43:38+04:00 db1 node_exporter[6716]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:43:49+04:00 db1 CRON[2375]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:43:52+04:00 db1 sshd[2497]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:43:53+04:00 db1 sshd[3158]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:43:59+04:00 db1 node_exporter[9057]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:44:03+04:00 db1 node_exporter[1839]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:44:14+04:00 db1 sshd[2182]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:44:16+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:44:24+04:00 db1 systemd[1]: Started session-4788.scope - Session 4788 of User deploy.
+2026-11-20T03:44:36+04:00 db1 sshd[2767]: Accepted publickey for deploy from 10.0.4.21 port 54985 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:44:40+04:00 db1 sshd[9213]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:44:49+04:00 db1 node_exporter[6436]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:44:50+04:00 db1 sshd[1385]: Accepted publickey for deploy from 10.0.4.21 port 47241 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:44:59+04:00 db1 sshd[4464]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:45:03+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:45:08+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:45:12+04:00 db1 systemd[1]: Started session-6552.scope - Session 6552 of User deploy.
+2026-11-20T03:45:19+04:00 db1 postgres[9567]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:45:20+04:00 db1 postgres[2460]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:45:21+04:00 db1 postgres[9417]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:45:24+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:45:25+04:00 db1 sshd[6252]: Accepted publickey for deploy from 10.0.4.21 port 43918 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:45:34+04:00 db1 node_exporter[6944]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:45:43+04:00 db1 sshd[2227]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:45:47+04:00 db1 sshd[9414]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:45:55+04:00 db1 postgres[8813]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:46:01+04:00 db1 node_exporter[8321]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:46:02+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:46:07+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:46:10+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:46:15+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:46:24+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:46:26+04:00 db1 CRON[1522]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:46:29+04:00 db1 node_exporter[2745]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:46:35+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:46:42+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:46:51+04:00 db1 sshd[8505]: Accepted publickey for deploy from 10.0.4.21 port 58085 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:46:53+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:47:01+04:00 db1 sshd[4030]: Accepted publickey for deploy from 10.0.4.21 port 59793 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:47:06+04:00 db1 systemd[1]: Started session-7442.scope - Session 7442 of User deploy.
+2026-11-20T03:47:09+04:00 db1 sshd[9045]: Accepted publickey for deploy from 10.0.4.21 port 43506 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:47:18+04:00 db1 postgres[5061]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:47:23+04:00 db1 node_exporter[8687]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:47:29+04:00 db1 postgres[3831]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:47:37+04:00 db1 postgres[1170]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:47:38+04:00 db1 CRON[6358]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:47:44+04:00 db1 sshd[6993]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:47:50+04:00 db1 postgres[7462]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:47:55+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:48:02+04:00 db1 sshd[1855]: Accepted publickey for deploy from 10.0.4.21 port 45617 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:48:05+04:00 db1 sshd[5148]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:48:14+04:00 db1 sshd[9832]: Accepted publickey for deploy from 10.0.4.21 port 51023 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:48:15+04:00 db1 postgres[3828]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:48:18+04:00 db1 node_exporter[1786]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:48:26+04:00 db1 postgres[8704]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:48:30+04:00 db1 postgres[6913]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:48:32+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:48:33+04:00 db1 CRON[4720]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:48:35+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:48:39+04:00 db1 systemd[1]: Started session-7583.scope - Session 7583 of User deploy.
+2026-11-20T03:48:55+04:00 db1 postgres[6651]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:49:01+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:49:09+04:00 db1 systemd[1]: Started session-7822.scope - Session 7822 of User deploy.
+2026-11-20T03:49:13+04:00 db1 sshd[4414]: Accepted publickey for deploy from 10.0.4.21 port 51873 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:49:22+04:00 db1 postgres[3045]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:49:23+04:00 db1 systemd[1]: Started session-8083.scope - Session 8083 of User deploy.
+2026-11-20T03:49:35+04:00 db1 sshd[9440]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:49:37+04:00 db1 sshd[1946]: Accepted publickey for deploy from 10.0.4.21 port 47176 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:49:50+04:00 db1 postgres[9446]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:49:58+04:00 db1 node_exporter[9197]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:50:02+04:00 db1 node_exporter[2848]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:50:08+04:00 db1 CRON[1908]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:50:17+04:00 db1 CRON[9231]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:50:26+04:00 db1 systemd[1]: Started session-3530.scope - Session 3530 of User deploy.
+2026-11-20T03:50:30+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:50:36+04:00 db1 sshd[4830]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:50:40+04:00 db1 node_exporter[8672]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:50:42+04:00 db1 CRON[6573]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:50:46+04:00 db1 node_exporter[5188]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:50:55+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:50:58+04:00 db1 sshd[2799]: Accepted publickey for deploy from 10.0.4.21 port 55150 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:51:02+04:00 db1 sshd[7953]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:51:03+04:00 db1 systemd[1]: Started session-1028.scope - Session 1028 of User deploy.
+2026-11-20T03:51:05+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:51:11+04:00 db1 systemd[1]: Started session-3811.scope - Session 3811 of User deploy.
+2026-11-20T03:51:20+04:00 db1 postgres[7688]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:51:24+04:00 db1 sshd[3641]: Accepted publickey for deploy from 10.0.4.21 port 53439 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:51:33+04:00 db1 sshd[8299]: Accepted publickey for deploy from 10.0.4.21 port 42784 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:51:36+04:00 db1 sshd[6173]: Accepted publickey for deploy from 10.0.4.21 port 44078 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:51:45+04:00 db1 sshd[4008]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:51:53+04:00 db1 systemd[1]: Started session-8966.scope - Session 8966 of User deploy.
+2026-11-20T03:51:58+04:00 db1 systemd[1]: Started session-9495.scope - Session 9495 of User deploy.
+2026-11-20T03:52:06+04:00 db1 node_exporter[3369]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:52:09+04:00 db1 sshd[2200]: Accepted publickey for deploy from 10.0.4.21 port 51527 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:52:16+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:52:29+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:52:38+04:00 db1 CRON[1682]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:52:44+04:00 db1 node_exporter[7580]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:52:49+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:52:59+04:00 db1 postgres[3562]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:53:10+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:53:18+04:00 db1 systemd[1]: Started session-9121.scope - Session 9121 of User deploy.
+2026-11-20T03:53:24+04:00 db1 node_exporter[1324]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:53:33+04:00 db1 node_exporter[6326]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:53:35+04:00 db1 postgres[5170]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:53:40+04:00 db1 CRON[7070]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:53:42+04:00 db1 postgres[9830]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:53:47+04:00 db1 postgres[5717]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:53:54+04:00 db1 sshd[1974]: Accepted publickey for deploy from 10.0.4.21 port 44606 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:53:57+04:00 db1 sshd[4735]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:54:00+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:54:07+04:00 db1 sshd[1653]: Accepted publickey for deploy from 10.0.4.21 port 56281 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:54:17+04:00 db1 sshd[1624]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:54:18+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:54:19+04:00 db1 postgres[3760]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:54:27+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:54:31+04:00 db1 postgres[4244]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:54:40+04:00 db1 sshd[8309]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:54:48+04:00 db1 CRON[3868]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:54:51+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:54:59+04:00 db1 node_exporter[1549]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:55:08+04:00 db1 CRON[8398]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:55:09+04:00 db1 postgres[7486]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:55:12+04:00 db1 CRON[9462]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:55:20+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:55:21+04:00 db1 node_exporter[9435]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:55:37+04:00 db1 postgres[7170]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:55:42+04:00 db1 sshd[1070]: Accepted publickey for deploy from 10.0.4.21 port 59001 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:55:48+04:00 db1 postgres[5297]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:55:51+04:00 db1 node_exporter[9007]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:55:53+04:00 db1 systemd[1]: Started session-1760.scope - Session 1760 of User deploy.
+2026-11-20T03:56:00+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:56:12+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:56:16+04:00 db1 systemd[1]: Started session-7035.scope - Session 7035 of User deploy.
+2026-11-20T03:56:17+04:00 db1 systemd[1]: Started session-5903.scope - Session 5903 of User deploy.
+2026-11-20T03:56:19+04:00 db1 sshd[5553]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:56:23+04:00 db1 node_exporter[9205]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:56:30+04:00 db1 sshd[8474]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:56:37+04:00 db1 systemd[1]: Started session-2943.scope - Session 2943 of User deploy.
+2026-11-20T03:56:40+04:00 db1 sshd[1876]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:56:49+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:56:53+04:00 db1 sshd[9296]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:57:01+04:00 db1 systemd[1]: Started session-1418.scope - Session 1418 of User deploy.
+2026-11-20T03:57:03+04:00 db1 CRON[4529]: (root) CMD (/usr/lib/sysstat/debian-sa1 1 1)
+2026-11-20T03:57:11+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:57:14+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:57:23+04:00 db1 sshd[6510]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:57:26+04:00 db1 sshd[8764]: Accepted publickey for deploy from 10.0.4.21 port 47334 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:57:31+04:00 db1 sshd[1998]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:57:34+04:00 db1 sshd[2033]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:57:43+04:00 db1 systemd[1]: Started session-4477.scope - Session 4477 of User deploy.
+2026-11-20T03:57:50+04:00 db1 systemd[1]: Started session-6124.scope - Session 6124 of User deploy.
+2026-11-20T03:57:57+04:00 db1 sshd[8591]: Accepted publickey for deploy from 10.0.4.21 port 55757 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:58:06+04:00 db1 sshd[5240]: Accepted publickey for deploy from 10.0.4.21 port 45259 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:58:15+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:58:18+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:58:26+04:00 db1 sshd[7023]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:58:35+04:00 db1 systemd[1]: Started session-6382.scope - Session 6382 of User deploy.
+2026-11-20T03:58:41+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:58:43+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:58:48+04:00 db1 postgres[7308]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:58:57+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.
+2026-11-20T03:59:03+04:00 db1 sshd[8508]: Accepted publickey for deploy from 10.0.4.21 port 44063 ssh2: ED25519 SHA256:q2B9
+2026-11-20T03:59:08+04:00 db1 systemd[1]: Started session-7053.scope - Session 7053 of User deploy.
+2026-11-20T03:59:14+04:00 db1 systemd[1]: Started session-4240.scope - Session 4240 of User deploy.
+2026-11-20T03:59:17+04:00 db1 postgres[4085]: LOG:  checkpoint complete: wrote 412 buffers (2.5%); 0 WAL file(s) added
+2026-11-20T03:59:21+04:00 db1 sshd[5801]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:59:32+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:59:41+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:59:46+04:00 db1 systemd[1]: Starting logrotate.service - Rotate log files...
+2026-11-20T03:59:47+04:00 db1 sshd[1806]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:59:49+04:00 db1 sshd[6128]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+2026-11-20T03:59:50+04:00 db1 node_exporter[7811]: level=info msg="Listening on" address=[::]:9100
+2026-11-20T03:59:59+04:00 db1 systemd[1]: logrotate.service: Deactivated successfully.

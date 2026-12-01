@@ -1,0 +1,208 @@
+# Default rules. Each [[rule]] needs: id, title, severity (critical | warning), evidence (found | suspected),
+# contains (plain strings; a line must contain at least one before the pattern is tried, which keeps scanning fast),
+# pattern (a Python regex, searched in the message part of each line), why, check.
+# Named groups in the pattern, such as (?P<device>...), group the findings per value: one finding per device or process.
+# When a pattern has alternatives with different groups, the first group that matched is used.
+#
+# evidence = "found":     the line itself proves the event happened (a process was killed, a sector failed).
+# evidence = "suspected": the line is a symptom; something else is the cause and needs confirming.
+
+[[rule]]
+id = "kernel-panic"
+title = "Kernel panic"
+severity = "critical"
+evidence = "found"
+pattern = 'Kernel panic - not syncing'
+contains = ['Kernel panic']
+why = "The kernel stopped. Anything after this line is from the next boot."
+check = "Read the lines just before the panic for the cause; check whether kdump saved a vmcore (/var/crash)."
+
+[[rule]]
+id = "kernel-bug"
+title = "Kernel BUG or oops"
+severity = "critical"
+evidence = "found"
+pattern = 'kernel BUG at|BUG: unable to handle|general protection fault|Oops: \d+'
+contains = ['kernel BUG at', 'BUG: unable to handle', 'general protection fault', 'Oops: ']
+why = "A kernel code path crashed. The system may be unstable until reboot."
+check = "Find the Call Trace that follows; note the module and kernel version, then search known bugs for them."
+
+[[rule]]
+id = "oom-kill"
+title = "Process killed by the OOM killer"
+severity = "critical"
+evidence = "found"
+pattern = '(?:Memory cgroup out of memory|Out of memory): Kill(?:ed)? process \d+ \((?P<process>[^)]+)\)'
+contains = ['out of memory: Kill', 'Out of memory: Kill']
+why = "Memory ran out (for the whole host, or for a cgroup/container limit) and the kernel killed a process."
+check = "Memory cgroup means a container or unit limit, not the host; compare the limit with the process's anon-rss in the same line."
+
+[[rule]]
+id = "disk-io-error"
+title = "Disk I/O error"
+severity = "critical"
+evidence = "found"
+pattern = '(?:I/O error, dev|Buffer I/O error on dev(?:ice)?) (?P<device>[\w-]+)'
+contains = ['I/O error, dev', 'Buffer I/O error on dev']
+why = "Reads or writes failed on a block device. Data on it may be at risk."
+check = "smartctl -a /dev/DEVICE (or nvme smart-log); check cabling or the controller if several devices fail at once."
+
+[[rule]]
+id = "fs-error"
+title = "Filesystem error or forced read-only"
+severity = "critical"
+evidence = "found"
+pattern = 'EXT4-fs error \(device (?P<device>[\w-]+)\)|XFS \((?P<xfsdev>[\w-]+)\): (?:Corruption|.*[Ss]hut ?down)|Remounting filesystem read-only'
+contains = ['EXT4-fs error', 'XFS (', 'Remounting filesystem read-only']
+why = "The filesystem detected corruption or an I/O failure and protected itself, usually by going read-only."
+check = "Look for disk I/O errors just before; do not run fsck on a mounted filesystem; plan a repair window."
+
+[[rule]]
+id = "nvme-controller-down"
+title = "NVMe controller reset or down"
+severity = "critical"
+evidence = "found"
+pattern = '(?P<device>nvme\d+): (?:controller is down|Removing after probe failure|Device not ready)'
+contains = ['controller is down', 'Removing after probe failure', 'Device not ready']
+why = "The NVMe controller stopped responding; the drive may drop out entirely."
+check = "nvme smart-log /dev/DEVICE; check firmware version and PCIe errors (AER) around the same time."
+
+[[rule]]
+id = "nvme-timeout"
+title = "NVMe command timeout"
+severity = "warning"
+evidence = "found"
+pattern = '(?P<device>nvme\d+): I/O \d+ QID \d+ timeout'
+contains = [' QID ']
+why = "The drive did not answer a command in time. Isolated timeouts happen; repeated ones usually precede a reset."
+check = "Count them over time; nvme smart-log /dev/DEVICE; compare firmware with the vendor's known issues."
+
+[[rule]]
+id = "hardware-error"
+title = "Machine check or memory error"
+severity = "critical"
+evidence = "found"
+pattern = '\[Hardware Error\]|Machine check events logged|EDAC .*\bUE\b|EDAC .*[Uu]ncorrect'
+contains = ['[Hardware Error]', 'Machine check events logged', 'EDAC ']
+why = "The CPU or memory controller reported a hardware fault."
+check = "rasdaemon / ras-mc-ctl --errors, or the BMC/IPMI event log (ipmitool sel list), to find the failing DIMM or CPU."
+
+[[rule]]
+id = "memory-corrected"
+title = "Corrected memory errors (ECC)"
+severity = "warning"
+evidence = "found"
+pattern = 'EDAC .*\bCE\b|EDAC .*[Cc]orrected'
+contains = ['EDAC ']
+why = "ECC fixed memory errors. Harmless alone, but a rising count often predicts an uncorrectable error."
+check = "ras-mc-ctl --error-count to see which DIMM; schedule a replacement if the count keeps growing."
+
+[[rule]]
+id = "soft-lockup"
+title = "CPU soft lockup"
+severity = "critical"
+evidence = "found"
+pattern = 'soft lockup - CPU#(?P<cpu>\d+) stuck'
+contains = ['soft lockup']
+why = "A CPU ran kernel code without yielding for tens of seconds; the host may look frozen."
+check = "Read the stack trace after it; look at what else is stuck (hung tasks, storage) at the same time."
+
+[[rule]]
+id = "hung-task"
+title = "Task blocked for a long time"
+severity = "warning"
+evidence = "suspected"
+pattern = 'INFO: task (?P<process>\S+?):\d+ blocked for more than \d+ seconds'
+contains = ['blocked for more than']
+why = "A process waited in the kernel for minutes. This is a symptom; the usual cause is slow or failed storage or NFS."
+check = "Look for I/O errors, NVMe timeouts or 'not responding' NFS servers in the same minutes."
+
+[[rule]]
+id = "rcu-stall"
+title = "RCU stall"
+severity = "warning"
+evidence = "suspected"
+pattern = 'rcu: INFO: rcu_\w+ detected stalls|rcu_sched detected stalls'
+contains = ['detected stalls']
+why = "A CPU stopped reporting to RCU; often the same root cause as a soft lockup, or an overloaded hypervisor."
+check = "On a VM, check host steal time and CPU overcommit; on bare metal, read the stack traces that follow."
+
+[[rule]]
+id = "segfault"
+title = "Process crashed (segfault)"
+severity = "warning"
+evidence = "found"
+pattern = '(?P<process>[\w.:/-]+)\[\d+\]: segfault at|(?P<arm64>[\w.:/-]+)\[\d+\]: unhandled (?:exception|level \d+ [\w ]+ fault)'
+contains = ['segfault at', 'unhandled ']
+why = "A user-space process accessed invalid memory and was killed (x86 logs 'segfault at', arm64 'unhandled exception')."
+check = "The 'in LIBRARY' part names the library it crashed in; check for a core dump (coredumpctl list)."
+
+[[rule]]
+id = "service-failed"
+title = "Service failed"
+severity = "warning"
+evidence = "found"
+pattern = "(?P<unit>[\\w@.-]+\\.service): (?:Failed with result|Main process exited, code=(?:killed|dumped))"
+contains = ['Failed with result', 'Main process exited, code=killed', 'Main process exited, code=dumped']
+why = "A systemd unit exited unsuccessfully."
+check = "journalctl -u UNIT -n 100 for its own output just before the failure."
+
+[[rule]]
+id = "service-restart-loop"
+title = "Service gave up restarting"
+severity = "critical"
+evidence = "found"
+pattern = "(?P<unit>[\\w@.-]+\\.service): Start request repeated too quickly"
+contains = ['Start request repeated too quickly']
+why = "systemd hit the restart limit and stopped trying. The service stays down until someone acts."
+check = "journalctl -u UNIT for the first failure, not the last; systemctl reset-failed UNIT after fixing it."
+
+[[rule]]
+id = "link-down"
+title = "Network link down"
+severity = "warning"
+evidence = "suspected"
+pattern = '(?P<iface>[\w.-]+): NIC Link is Down|link status definitely down for interface (?P<bondslave>[\w.-]+)|\(slave (?P<slave>[\w.-]+)\): link status definitely down|(?P<carrier>[\w.-]+): Link is Down'
+contains = ['Link is Down', 'link status definitely down']
+why = "A network interface lost its link. Repeated down/up is a flap: cable, transceiver, switch port or driver."
+check = "ethtool IFACE and ethtool -S IFACE for errors; compare the times with the switch logs."
+
+[[rule]]
+id = "conntrack-full"
+title = "Connection tracking table full"
+severity = "critical"
+evidence = "found"
+pattern = 'nf_conntrack: (?:nf_conntrack: )?table full, dropping packet'
+contains = ['table full, dropping packet']
+why = "The kernel is dropping new connections because its connection-tracking table is full."
+check = "sysctl net.netfilter.nf_conntrack_count and _max; find what opens so many connections (conntrack -L)."
+
+[[rule]]
+id = "nfs-not-responding"
+title = "NFS server not responding"
+severity = "warning"
+evidence = "suspected"
+pattern = 'nfs: server (?P<server>\S+) not responding'
+contains = ['not responding']
+why = "Processes using this NFS mount hang until it answers; often the cause of hung tasks."
+check = "Check the server and the network path to it; look for a matching 'server ... OK' line that ends the outage."
+
+[[rule]]
+id = "disk-full"
+title = "No space left on device"
+severity = "warning"
+evidence = "found"
+pattern = 'No space left on device'
+contains = ['No space left on device']
+why = "A write failed because a filesystem (or its inodes) is full."
+check = "df -h and df -i; du -xh --max-depth=1 on the full mount."
+
+[[rule]]
+id = "smart-failing"
+title = "SMART reports failing or bad sectors"
+severity = "critical"
+evidence = "found"
+pattern = 'Device: (?P<device>\S+).*(?:FAILING_NOW|SMART Failure|FAILED SMART self-check|Critical Warning|Currently unreadable \(pending\) sectors|Offline uncorrectable sectors)'
+contains = ['Device: ']
+why = "The drive's own health data shows unreadable sectors or a failing attribute."
+check = "smartctl -a DEVICE; plan a replacement, and check that data on it is redundant."

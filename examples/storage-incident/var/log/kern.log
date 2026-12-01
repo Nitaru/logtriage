@@ -1,0 +1,18 @@
+Nov 20 02:41:03 db1 kernel: e1000e 0000:00:1f.6 eno1: NIC Link is Down
+Nov 20 02:41:05 db1 kernel: e1000e 0000:00:1f.6 eno1: NIC Link is Up 1000 Mbps Full Duplex, Flow Control: None
+Nov 20 03:12:00 db1 kernel: nvme nvme0: I/O 100 QID 6 timeout, aborting
+Nov 20 03:12:31 db1 kernel: nvme nvme0: I/O 101 QID 6 timeout, aborting
+Nov 20 03:13:02 db1 kernel: nvme nvme0: I/O 102 QID 6 timeout, aborting
+Nov 20 03:13:33 db1 kernel: nvme nvme0: I/O 103 QID 6 timeout, aborting
+Nov 20 03:14:04 db1 kernel: nvme nvme0: I/O 104 QID 6 timeout, aborting
+Nov 20 03:14:35 db1 kernel: nvme nvme0: controller is down; will reset: CSTS=0xffffffff, PCI_STATUS=0x10
+Nov 20 03:14:36 db1 kernel: I/O error, dev nvme0n1, sector 88342016 op 0x1:(WRITE) flags 0x8800 phys_seg 1 prio class 2
+Nov 20 03:14:37 db1 kernel: I/O error, dev nvme0n1, sector 88342024 op 0x1:(WRITE) flags 0x8800 phys_seg 1 prio class 2
+Nov 20 03:14:38 db1 kernel: I/O error, dev nvme0n1, sector 88342032 op 0x1:(WRITE) flags 0x8800 phys_seg 1 prio class 2
+Nov 20 03:14:39 db1 kernel: I/O error, dev nvme0n1, sector 88342040 op 0x1:(WRITE) flags 0x8800 phys_seg 1 prio class 2
+Nov 20 03:14:40 db1 kernel: I/O error, dev nvme0n1, sector 88342048 op 0x1:(WRITE) flags 0x8800 phys_seg 1 prio class 2
+Nov 20 03:14:41 db1 kernel: I/O error, dev nvme0n1, sector 88342056 op 0x1:(WRITE) flags 0x8800 phys_seg 1 prio class 2
+Nov 20 03:14:43 db1 kernel: XFS (nvme0n1p1): log I/O error -5
+Nov 20 03:14:43 db1 kernel: XFS (nvme0n1p1): Filesystem has been shut down due to log error (0x2).
+Nov 20 03:16:50 db1 kernel: INFO: task postgres:2817 blocked for more than 122 seconds.
+Nov 20 03:16:51 db1 kernel: INFO: task xfsaild/nvme0n1p1:611 blocked for more than 122 seconds.

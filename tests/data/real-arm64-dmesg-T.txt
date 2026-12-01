@@ -1,0 +1,853 @@
+[Tue Dec  1 14:26:44 2026] Booting Linux on physical CPU 0x0000000000 [0x610f0000]
+[Tue Dec  1 14:26:44 2026] Linux version 7.0.14-linuxkit (root@buildkitsandbox) (gcc (Alpine 15.2.0) 15.2.0, GNU ld (GNU Binutils) 2.45.1) #1 SMP PREEMPT Fri Oct 30 13:45:20 UTC 2026 ()
+[Tue Dec  1 14:26:44 2026] OF: reserved mem: Reserved memory: No reserved-memory node in the DT
+[Tue Dec  1 14:26:44 2026] psci: probing for conduit method from DT.
+[Tue Dec  1 14:26:44 2026] psci: PSCIv1.1 detected in firmware.
+[Tue Dec  1 14:26:44 2026] psci: Using standard PSCI v0.2 function IDs
+[Tue Dec  1 14:26:44 2026] psci: Trusted OS migration not required
+[Tue Dec  1 14:26:44 2026] psci: SMC Calling Convention v1.1
+[Tue Dec  1 14:26:44 2026] Zone ranges:
+[Tue Dec  1 14:26:44 2026]   DMA      [mem 0x0000000070000000-0x00000000ffffffff]
+[Tue Dec  1 14:26:44 2026]   DMA32    empty
+[Tue Dec  1 14:26:44 2026]   Normal   [mem 0x0000000100000000-0x000000026fffffff]
+[Tue Dec  1 14:26:44 2026] Movable zone start for each node
+[Tue Dec  1 14:26:44 2026] Early memory node ranges
+[Tue Dec  1 14:26:44 2026]   node   0: [mem 0x0000000070000000-0x000000026fffffff]
+[Tue Dec  1 14:26:44 2026] Initmem setup node 0 [mem 0x0000000070000000-0x000000026fffffff]
+[Tue Dec  1 14:26:44 2026] percpu: Embedded 32 pages/cpu s90648 r8192 d32232 u131072
+[Tue Dec  1 14:26:44 2026] pcpu-alloc: s90648 r8192 d32232 u131072 alloc=32*4096
+[Tue Dec  1 14:26:44 2026] pcpu-alloc: [0] 00 [0] 01 [0] 02 [0] 03 [0] 04 [0] 05 [0] 06 [0] 07 
+[Tue Dec  1 14:26:44 2026] pcpu-alloc: [0] 08 [0] 09 
+[Tue Dec  1 14:26:44 2026] Detected PIPT I-cache on CPU0
+[Tue Dec  1 14:26:44 2026] CPU features: detected: Address authentication (IMP DEF algorithm)
+[Tue Dec  1 14:26:44 2026] CPU features: detected: GICv3 CPU interface
+[Tue Dec  1 14:26:44 2026] CPU features: detected: Spectre-v4
+[Tue Dec  1 14:26:44 2026] CPU features: detected: Spectre-BHB
+[Tue Dec  1 14:26:44 2026] alternatives: applying boot alternatives
+[Tue Dec  1 14:26:44 2026] Kernel command line: init=/initd loglevel=1 root=/dev/vdb rootfstype=erofs ro vsyscall=emulate panic=0 eth0.dhcp eth1.dhcp linuxkit.unified_cgroup_hierarchy=1 console=hvc0   virtio_net.disable_csum=1 slub_min_order=2 page_reporting.page_reporting_order=2 vpnkit.connect=connect://2/1999 com.docker.VMID=300cd16c-5f3d-4915-822a-4a639f16cf0a
+[Tue Dec  1 14:26:44 2026] Unknown kernel command line parameters "vsyscall=emulate", will be passed to user space.
+[Tue Dec  1 14:26:44 2026] printk: log buffer data + meta data: 131072 + 458752 = 589824 bytes
+[Tue Dec  1 14:26:44 2026] Dentry cache hash table entries: 1048576 (order: 11, 8388608 bytes, linear)
+[Tue Dec  1 14:26:44 2026] Inode-cache hash table entries: 524288 (order: 10, 4194304 bytes, linear)
+[Tue Dec  1 14:26:44 2026] software IO TLB: area num 16.
+[Tue Dec  1 14:26:44 2026] software IO TLB: mapped [mem 0x00000000fbfff000-0x00000000fffff000] (64MB)
+[Tue Dec  1 14:26:44 2026] Built 1 zonelists, mobility grouping on.  Total pages: 2097152
+[Tue Dec  1 14:26:44 2026] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[Tue Dec  1 14:26:44 2026] SLUB: HWalign=64, Order=2-3, MinObjects=0, CPUs=10, Nodes=1
+[Tue Dec  1 14:26:44 2026] ftrace: allocating 60750 entries in 238 pages
+[Tue Dec  1 14:26:44 2026] ftrace: allocated 238 pages with 6 groups
+[Tue Dec  1 14:26:44 2026] rcu: Hierarchical RCU implementation.
+[Tue Dec  1 14:26:44 2026] rcu: 	RCU restricting CPUs from NR_CPUS=24 to nr_cpu_ids=10.
+[Tue Dec  1 14:26:44 2026] 	Trampoline variant of Tasks RCU enabled.
+[Tue Dec  1 14:26:44 2026] 	Rude variant of Tasks RCU enabled.
+[Tue Dec  1 14:26:44 2026] 	Tracing variant of Tasks RCU enabled.
+[Tue Dec  1 14:26:44 2026] rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.
+[Tue Dec  1 14:26:44 2026] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=10
+[Tue Dec  1 14:26:44 2026] RCU Tasks: Setting shift to 4 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=10.
+[Tue Dec  1 14:26:44 2026] RCU Tasks Rude: Setting shift to 4 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=10.
+[Tue Dec  1 14:26:44 2026] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[Tue Dec  1 14:26:44 2026] GICv3: 988 SPIs implemented
+[Tue Dec  1 14:26:44 2026] GICv3: 0 Extended SPIs implemented
+[Tue Dec  1 14:26:44 2026] Root IRQ handler: gic_handle_irq
+[Tue Dec  1 14:26:44 2026] GICv3: GICv3 features: 16 PPIs, RSS
+[Tue Dec  1 14:26:44 2026] GICv3: GICD_CTLR.DS=1, SCR_EL3.FIQ=0
+[Tue Dec  1 14:26:44 2026] GICv3: CPU0: found redistributor 0 region 0:0x0000000010010000
+[Tue Dec  1 14:26:44 2026] rcu: 	Offload RCU callbacks from CPUs: 0-9.
+[Tue Dec  1 14:26:44 2026] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[Tue Dec  1 14:26:44 2026] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+[Tue Dec  1 14:26:44 2026] arch_timer: cp15 timer running at 24.00MHz (virt).
+[Tue Dec  1 14:26:44 2026] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x588fe9dc0, max_idle_ns: 440795202592 ns
+[Tue Dec  1 14:26:44 2026] sched_clock: 56 bits at 24MHz, resolution 41ns, wraps every 4398046511097ns
+[Tue Dec  1 14:26:44 2026] Console: colour dummy device 80x25
+[Tue Dec  1 14:26:44 2026] Calibrating delay loop (skipped), value calculated using timer frequency.. 48.00 BogoMIPS (lpj=24000)
+[Tue Dec  1 14:26:44 2026] pid_max: default: 32768 minimum: 301
+[Tue Dec  1 14:26:44 2026] LSM support for eBPF active
+[Tue Dec  1 14:26:44 2026] landlock: Up and running.
+[Tue Dec  1 14:26:44 2026] Mount-cache hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[Tue Dec  1 14:26:44 2026] Mountpoint-cache hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[Tue Dec  1 14:26:44 2026] VFS: Finished mounting rootfs on nullfs
+[Tue Dec  1 14:26:44 2026] rcu: Hierarchical SRCU implementation.
+[Tue Dec  1 14:26:44 2026] rcu: 	Max phase no-delay instances is 400.
+[Tue Dec  1 14:26:44 2026] Timer migration: 2 hierarchy levels; 8 children per group; 2 crossnode level
+[Tue Dec  1 14:26:44 2026] smp: Bringing up secondary CPUs ...
+[Tue Dec  1 14:26:44 2026] Detected PIPT I-cache on CPU1
+[Tue Dec  1 14:26:44 2026] GICv3: CPU1: found redistributor 1 region 0:0x0000000010030000
+[Tue Dec  1 14:26:44 2026] CPU1: Booted secondary processor 0x0000000001 [0x610f0000]
+[Tue Dec  1 14:26:44 2026] Detected PIPT I-cache on CPU2
+[Tue Dec  1 14:26:44 2026] GICv3: CPU2: found redistributor 2 region 0:0x0000000010050000
+[Tue Dec  1 14:26:44 2026] CPU2: Booted secondary processor 0x0000000002 [0x610f0000]
+[Tue Dec  1 14:26:44 2026] Detected PIPT I-cache on CPU3
+[Tue Dec  1 14:26:44 2026] GICv3: CPU3: found redistributor 3 region 0:0x0000000010070000
+[Tue Dec  1 14:26:44 2026] CPU3: Booted secondary processor 0x0000000003 [0x610f0000]
+[Tue Dec  1 14:26:44 2026] Detected PIPT I-cache on CPU4
+[Tue Dec  1 14:26:44 2026] GICv3: CPU4: found redistributor 4 region 0:0x0000000010090000
+[Tue Dec  1 14:26:44 2026] CPU4: Booted secondary processor 0x0000000004 [0x610f0000]
+[Tue Dec  1 14:26:44 2026] Detected PIPT I-cache on CPU5
+[Tue Dec  1 14:26:44 2026] GICv3: CPU5: found redistributor 5 region 0:0x00000000100b0000
+[Tue Dec  1 14:26:44 2026] CPU5: Booted secondary processor 0x0000000005 [0x610f0000]
+[Tue Dec  1 14:26:44 2026] Detected PIPT I-cache on CPU6
+[Tue Dec  1 14:26:44 2026] GICv3: CPU6: found redistributor 6 region 0:0x00000000100d0000
+[Tue Dec  1 14:26:44 2026] CPU6: Booted secondary processor 0x0000000006 [0x610f0000]
+[Tue Dec  1 14:26:44 2026] Detected PIPT I-cache on CPU7
+[Tue Dec  1 14:26:44 2026] GICv3: CPU7: found redistributor 7 region 0:0x00000000100f0000
+[Tue Dec  1 14:26:44 2026] CPU7: Booted secondary processor 0x0000000007 [0x610f0000]
+[Tue Dec  1 14:26:44 2026] Detected PIPT I-cache on CPU8
+[Tue Dec  1 14:26:44 2026] GICv3: CPU8: found redistributor 8 region 0:0x0000000010110000
+[Tue Dec  1 14:26:44 2026] CPU8: Booted secondary processor 0x0000000008 [0x610f0000]
+[Tue Dec  1 14:26:44 2026] Detected PIPT I-cache on CPU9
+[Tue Dec  1 14:26:44 2026] GICv3: CPU9: found redistributor 9 region 0:0x0000000010130000
+[Tue Dec  1 14:26:44 2026] CPU9: Booted secondary processor 0x0000000009 [0x610f0000]
+[Tue Dec  1 14:26:44 2026] smp: Brought up 1 node, 10 CPUs
+[Tue Dec  1 14:26:44 2026] SMP: Total of 10 processors activated.
+[Tue Dec  1 14:26:44 2026] CPU: All CPU(s) started at EL1
+[Tue Dec  1 14:26:44 2026] CPU features: detected: Branch Target Identification
+[Tue Dec  1 14:26:44 2026] CPU features: detected: ARMv8.4 Translation Table Level
+[Tue Dec  1 14:26:44 2026] CPU features: detected: Data cache clean to the PoU not required for I/D coherence
+[Tue Dec  1 14:26:44 2026] CPU features: detected: Common not Private translations
+[Tue Dec  1 14:26:44 2026] CPU features: detected: CRC32 instructions
+[Tue Dec  1 14:26:44 2026] CPU features: detected: Data cache clean to Point of Deep Persistence
+[Tue Dec  1 14:26:44 2026] CPU features: detected: Data cache clean to Point of Persistence
+[Tue Dec  1 14:26:44 2026] CPU features: detected: Data independent timing control (DIT)
+[Tue Dec  1 14:26:44 2026] CPU features: detected: E0PD
+[Tue Dec  1 14:26:44 2026] CPU features: detected: Enhanced Privileged Access Never
+[Tue Dec  1 14:26:44 2026] CPU features: detected: Generic authentication (IMP DEF algorithm)
+[Tue Dec  1 14:26:44 2026] CPU features: detected: RCpc load-acquire (LDAPR)
+[Tue Dec  1 14:26:44 2026] CPU features: detected: LSE atomic instructions
+[Tue Dec  1 14:26:44 2026] CPU features: detected: Privileged Access Never
+[Tue Dec  1 14:26:44 2026] CPU features: detected: RAS Extension Support
+[Tue Dec  1 14:26:44 2026] CPU features: detected: Speculation barrier (SB)
+[Tue Dec  1 14:26:44 2026] CPU features: detected: TLB range maintenance instructions
+[Tue Dec  1 14:26:44 2026] CPU features: detected: XNX
+[Tue Dec  1 14:26:44 2026] alternatives: applying system-wide alternatives
+[Tue Dec  1 14:26:44 2026] Memory: 8115252K/8388608K available (21376K kernel code, 2954K rwdata, 11520K rodata, 2304K init, 704K bss, 266460K reserved, 0K cma-reserved)
+[Tue Dec  1 14:26:44 2026] devtmpfs: initialized
+[Tue Dec  1 14:26:44 2026] posixtimers hash table entries: 8192 (order: 5, 131072 bytes, linear)
+[Tue Dec  1 14:26:44 2026] futex hash table entries: 4096 (262144 bytes on 1 NUMA nodes, total 256 KiB, linear).
+[Tue Dec  1 14:26:44 2026] 23008 pages in range for non-PLT usage
+[Tue Dec  1 14:26:44 2026] 514528 pages in range for PLT usage
+[Tue Dec  1 14:26:44 2026] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[Tue Dec  1 14:26:44 2026] DMA: preallocated 1024 KiB GFP_KERNEL pool for atomic allocations
+[Tue Dec  1 14:26:44 2026] DMA: preallocated 1024 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[Tue Dec  1 14:26:44 2026] audit: initializing netlink subsys (disabled)
+[Tue Dec  1 14:26:44 2026] audit: type=2000 audit(0.018:1): state=initialized audit_enabled=0 res=1
+[Tue Dec  1 14:26:44 2026] cpuidle: using governor menu
+[Tue Dec  1 14:26:44 2026] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[Tue Dec  1 14:26:44 2026] ASID allocator initialised with 65536 entries
+[Tue Dec  1 14:26:44 2026] Serial: AMBA PL011 UART driver
+[Tue Dec  1 14:26:44 2026] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[Tue Dec  1 14:26:44 2026] HugeTLB: 0 KiB vmemmap can be freed for a 1.00 GiB page
+[Tue Dec  1 14:26:44 2026] HugeTLB: registered 32.0 MiB page size, pre-allocated 0 pages
+[Tue Dec  1 14:26:44 2026] HugeTLB: 0 KiB vmemmap can be freed for a 32.0 MiB page
+[Tue Dec  1 14:26:44 2026] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[Tue Dec  1 14:26:44 2026] HugeTLB: 0 KiB vmemmap can be freed for a 2.00 MiB page
+[Tue Dec  1 14:26:44 2026] HugeTLB: registered 64.0 KiB page size, pre-allocated 0 pages
+[Tue Dec  1 14:26:44 2026] HugeTLB: 0 KiB vmemmap can be freed for a 64.0 KiB page
+[Tue Dec  1 14:26:44 2026] raid6: skipped pq benchmark and selected neonx8
+[Tue Dec  1 14:26:44 2026] raid6: using neon recovery algorithm
+[Tue Dec  1 14:26:44 2026] SCSI subsystem initialized
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver usbfs
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver hub
+[Tue Dec  1 14:26:44 2026] usbcore: registered new device driver usb
+[Tue Dec  1 14:26:44 2026] pps_core: LinuxPPS API ver. 1 registered
+[Tue Dec  1 14:26:44 2026] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[Tue Dec  1 14:26:44 2026] vgaarb: loaded
+[Tue Dec  1 14:26:44 2026] clocksource: Switched to clocksource arch_sys_counter
+[Tue Dec  1 14:26:44 2026] VFS: Disk quotas dquot_6.6.0
+[Tue Dec  1 14:26:44 2026] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[Tue Dec  1 14:26:44 2026] netfs: FS-Cache loaded
+[Tue Dec  1 14:26:44 2026] CacheFiles: Loaded
+[Tue Dec  1 14:26:44 2026] NET: Registered PF_INET protocol family
+[Tue Dec  1 14:26:44 2026] IP idents hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[Tue Dec  1 14:26:44 2026] tcp_listen_portaddr_hash hash table entries: 4096 (order: 4, 65536 bytes, linear)
+[Tue Dec  1 14:26:44 2026] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[Tue Dec  1 14:26:44 2026] TCP established hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[Tue Dec  1 14:26:44 2026] TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+[Tue Dec  1 14:26:44 2026] TCP: Hash tables configured (established 65536 bind 65536)
+[Tue Dec  1 14:26:44 2026] UDP hash table entries: 4096 (order: 6, 262144 bytes, linear)
+[Tue Dec  1 14:26:44 2026] UDP-Lite hash table entries: 4096 (order: 6, 262144 bytes, linear)
+[Tue Dec  1 14:26:44 2026] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[Tue Dec  1 14:26:44 2026] RPC: Registered named UNIX socket transport module.
+[Tue Dec  1 14:26:44 2026] RPC: Registered udp transport module.
+[Tue Dec  1 14:26:44 2026] RPC: Registered tcp transport module.
+[Tue Dec  1 14:26:44 2026] RPC: Registered tcp-with-tls transport module.
+[Tue Dec  1 14:26:44 2026] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[Tue Dec  1 14:26:44 2026] NET: Registered PF_XDP protocol family
+[Tue Dec  1 14:26:44 2026] PCI: CLS 0 bytes, default 64
+[Tue Dec  1 14:26:44 2026] workingset: timestamp_bits=46 max_order=21 bucket_order=0
+[Tue Dec  1 14:26:44 2026] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[Tue Dec  1 14:26:44 2026] NFS: Registering the id_resolver key type
+[Tue Dec  1 14:26:44 2026] Key type id_resolver registered
+[Tue Dec  1 14:26:44 2026] Key type id_legacy registered
+[Tue Dec  1 14:26:44 2026] nfs4filelayout_init: NFSv4 File Layout Driver Registering...
+[Tue Dec  1 14:26:44 2026] nfs4flexfilelayout_init: NFSv4 Flexfile Layout Driver Registering...
+[Tue Dec  1 14:26:44 2026] Key type cifs.idmap registered
+[Tue Dec  1 14:26:44 2026] fuse: init (API version 7.45)
+[Tue Dec  1 14:26:44 2026] SGI XFS with security attributes, no debug enabled
+[Tue Dec  1 14:26:44 2026] 9p: Installing v9fs 9p2000 file system support
+[Tue Dec  1 14:26:44 2026] NET: Registered PF_ALG protocol family
+[Tue Dec  1 14:26:44 2026] xor: measuring software checksum speed
+[Tue Dec  1 14:26:44 2026]    8regs           : 70179 MB/sec
+[Tue Dec  1 14:26:44 2026]    32regs          : 73111 MB/sec
+[Tue Dec  1 14:26:44 2026]    arm64_neon      : 63552 MB/sec
+[Tue Dec  1 14:26:44 2026] xor: using function: 32regs (73111 MB/sec)
+[Tue Dec  1 14:26:44 2026] Key type asymmetric registered
+[Tue Dec  1 14:26:44 2026] Asymmetric key parser 'x509' registered
+[Tue Dec  1 14:26:44 2026] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 248)
+[Tue Dec  1 14:26:44 2026] io scheduler mq-deadline registered
+[Tue Dec  1 14:26:44 2026] io scheduler kyber registered
+[Tue Dec  1 14:26:44 2026] pl061_gpio 20060000.pl061: PL061 GPIO chip registered
+[Tue Dec  1 14:26:44 2026] pci-host-generic 40000000.pci: host bridge /pci ranges:
+[Tue Dec  1 14:26:44 2026] pci-host-generic 40000000.pci:       IO 0x006fff0000..0x006fffffff -> 0x0000000000
+[Tue Dec  1 14:26:44 2026] pci-host-generic 40000000.pci:      MEM 0x0050000000..0x006ffdffff -> 0x0050000000
+[Tue Dec  1 14:26:44 2026] pci-host-generic 40000000.pci:      MEM 0x0280000000..0x067fffffff -> 0x0280000000
+[Tue Dec  1 14:26:44 2026] pci-host-generic 40000000.pci: Memory resource size exceeds max for 32 bits
+[Tue Dec  1 14:26:44 2026] pci-host-generic 40000000.pci: ECAM at [mem 0x40000000-0x4fffffff] for [bus 00-ff]
+[Tue Dec  1 14:26:44 2026] pci-host-generic 40000000.pci: PCI host bridge to bus 0000:00
+[Tue Dec  1 14:26:44 2026] pci_bus 0000:00: root bus resource [bus 00-ff]
+[Tue Dec  1 14:26:44 2026] pci_bus 0000:00: root bus resource [io  0x0000-0xffff]
+[Tue Dec  1 14:26:44 2026] pci_bus 0000:00: root bus resource [mem 0x50000000-0x6ffdffff]
+[Tue Dec  1 14:26:44 2026] pci_bus 0000:00: root bus resource [mem 0x280000000-0x67fffffff]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:00.0: [106b:1a05] type 00 class 0x060000 conventional PCI endpoint
+[Tue Dec  1 14:26:44 2026] pci 0000:00:01.0: [1af4:1041] type 00 class 0x020000 conventional PCI endpoint
+[Tue Dec  1 14:26:44 2026] pci 0000:00:01.0: BAR 0 [mem 0x00000000-0x0000ffff 64bit]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:01.0: BAR 2 [mem 0x00000000-0x0000003f]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:05.0: [1af4:1043] type 00 class 0x078000 conventional PCI endpoint
+[Tue Dec  1 14:26:44 2026] pci 0000:00:05.0: BAR 0 [mem 0x00000000-0x0000ffff 64bit]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:05.0: BAR 2 [mem 0x00000000-0x0000007f]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:06.0: [1af4:1042] type 00 class 0x018000 conventional PCI endpoint
+[Tue Dec  1 14:26:44 2026] pci 0000:00:06.0: BAR 0 [mem 0x00000000-0x0000ffff 64bit]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:06.0: BAR 2 [mem 0x00000000-0x0000003f]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:07.0: [1af4:1042] type 00 class 0x018000 conventional PCI endpoint
+[Tue Dec  1 14:26:44 2026] pci 0000:00:07.0: BAR 0 [mem 0x00000000-0x0000ffff 64bit]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:07.0: BAR 2 [mem 0x00000000-0x0000003f]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:08.0: [1af4:105a] type 00 class 0x018000 conventional PCI endpoint
+[Tue Dec  1 14:26:44 2026] pci 0000:00:08.0: BAR 0 [mem 0x00000000-0x0000ffff 64bit]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:08.0: BAR 2 [mem 0x00000000-0x0000003f]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:09.0: [1af4:105a] type 00 class 0x018000 conventional PCI endpoint
+[Tue Dec  1 14:26:44 2026] pci 0000:00:09.0: BAR 0 [mem 0x00000000-0x0000ffff 64bit]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:09.0: BAR 2 [mem 0x00000000-0x0000003f]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0a.0: [1af4:105a] type 00 class 0x018000 conventional PCI endpoint
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0a.0: BAR 0 [mem 0x00000000-0x0000ffff 64bit]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0a.0: BAR 2 [mem 0x00000000-0x0000003f]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0b.0: [1af4:105a] type 00 class 0x018000 conventional PCI endpoint
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0b.0: BAR 0 [mem 0x00000000-0x0000ffff 64bit]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0b.0: BAR 2 [mem 0x00000000-0x0000003f]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0c.0: [1af4:105a] type 00 class 0x018000 conventional PCI endpoint
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0c.0: BAR 0 [mem 0x00000000-0x0000ffff 64bit]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0c.0: BAR 2 [mem 0x00000000-0x0000003f]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0d.0: [1af4:105a] type 00 class 0x018000 conventional PCI endpoint
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0d.0: BAR 0 [mem 0x00000000-0x0000ffff 64bit]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0d.0: BAR 2 [mem 0x00000000-0x0000003f]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0e.0: [1af4:1053] type 00 class 0x078000 conventional PCI endpoint
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0e.0: BAR 0 [mem 0x00000000-0x0000ffff 64bit]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0e.0: BAR 2 [mem 0x00000000-0x0000007f]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0f.0: [1af4:1044] type 00 class 0x100000 conventional PCI endpoint
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0f.0: BAR 0 [mem 0x00000000-0x00007fff 64bit]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0f.0: BAR 2 [mem 0x00000000-0x0000003f]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:10.0: [1af4:1045] type 00 class 0x058000 conventional PCI endpoint
+[Tue Dec  1 14:26:44 2026] pci 0000:00:10.0: BAR 0 [mem 0x00000000-0x0000ffff 64bit]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:10.0: BAR 2 [mem 0x00000000-0x0000003f]
+[Tue Dec  1 14:26:44 2026] pci 0000:00:01.0: BAR 0 [mem 0x280000000-0x28000ffff 64bit]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:05.0: BAR 0 [mem 0x280010000-0x28001ffff 64bit]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:06.0: BAR 0 [mem 0x280020000-0x28002ffff 64bit]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:07.0: BAR 0 [mem 0x280030000-0x28003ffff 64bit]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:08.0: BAR 0 [mem 0x280040000-0x28004ffff 64bit]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:09.0: BAR 0 [mem 0x280050000-0x28005ffff 64bit]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0a.0: BAR 0 [mem 0x280060000-0x28006ffff 64bit]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0b.0: BAR 0 [mem 0x280070000-0x28007ffff 64bit]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0c.0: BAR 0 [mem 0x280080000-0x28008ffff 64bit]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0d.0: BAR 0 [mem 0x280090000-0x28009ffff 64bit]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0e.0: BAR 0 [mem 0x2800a0000-0x2800affff 64bit]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:10.0: BAR 0 [mem 0x2800b0000-0x2800bffff 64bit]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0f.0: BAR 0 [mem 0x2800c0000-0x2800c7fff 64bit]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:05.0: BAR 2 [mem 0x50000000-0x5000007f]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0e.0: BAR 2 [mem 0x50000080-0x500000ff]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:01.0: BAR 2 [mem 0x50000100-0x5000013f]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:06.0: BAR 2 [mem 0x50000140-0x5000017f]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:07.0: BAR 2 [mem 0x50000180-0x500001bf]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:08.0: BAR 2 [mem 0x500001c0-0x500001ff]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:09.0: BAR 2 [mem 0x50000200-0x5000023f]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0a.0: BAR 2 [mem 0x50000240-0x5000027f]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0b.0: BAR 2 [mem 0x50000280-0x500002bf]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0c.0: BAR 2 [mem 0x500002c0-0x500002ff]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0d.0: BAR 2 [mem 0x50000300-0x5000033f]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:0f.0: BAR 2 [mem 0x50000340-0x5000037f]: assigned
+[Tue Dec  1 14:26:44 2026] pci 0000:00:10.0: BAR 2 [mem 0x50000380-0x500003bf]: assigned
+[Tue Dec  1 14:26:44 2026] pci_bus 0000:00: resource 4 [io  0x0000-0xffff]
+[Tue Dec  1 14:26:44 2026] pci_bus 0000:00: resource 5 [mem 0x50000000-0x6ffdffff]
+[Tue Dec  1 14:26:44 2026] pci_bus 0000:00: resource 6 [mem 0x280000000-0x67fffffff]
+[Tue Dec  1 14:26:44 2026] virtio-pci 0000:00:01.0: enabling device (0000 -> 0002)
+[Tue Dec  1 14:26:44 2026] virtio-pci 0000:00:05.0: enabling device (0000 -> 0002)
+[Tue Dec  1 14:26:44 2026] virtio-pci 0000:00:06.0: enabling device (0000 -> 0002)
+[Tue Dec  1 14:26:44 2026] virtio-pci 0000:00:07.0: enabling device (0000 -> 0002)
+[Tue Dec  1 14:26:44 2026] virtio-pci 0000:00:08.0: enabling device (0000 -> 0002)
+[Tue Dec  1 14:26:44 2026] virtiofs virtio4: discovered new tag: virtiofs0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio4: completion threaded_callbacks=0 inline_requests=0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio4: HVC endpoint=0 generation=0 caps=0x0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio4: HVC completion=direct queue_accounting=0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio4: HVC foreground opcodes=31 expanded=1
+[Tue Dec  1 14:26:44 2026] virtio-pci 0000:00:09.0: enabling device (0000 -> 0002)
+[Tue Dec  1 14:26:44 2026] virtiofs virtio5: discovered new tag: virtiofs1
+[Tue Dec  1 14:26:44 2026] virtiofs virtio5: completion threaded_callbacks=0 inline_requests=0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio5: HVC endpoint=0 generation=0 caps=0x0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio5: HVC completion=direct queue_accounting=0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio5: HVC foreground opcodes=31 expanded=1
+[Tue Dec  1 14:26:44 2026] virtio-pci 0000:00:0a.0: enabling device (0000 -> 0002)
+[Tue Dec  1 14:26:44 2026] virtiofs virtio6: discovered new tag: virtiofs2
+[Tue Dec  1 14:26:44 2026] virtiofs virtio6: completion threaded_callbacks=0 inline_requests=0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio6: HVC endpoint=0 generation=0 caps=0x0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio6: HVC completion=direct queue_accounting=0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio6: HVC foreground opcodes=31 expanded=1
+[Tue Dec  1 14:26:44 2026] virtio-pci 0000:00:0b.0: enabling device (0000 -> 0002)
+[Tue Dec  1 14:26:44 2026] virtiofs virtio7: discovered new tag: virtiofs3
+[Tue Dec  1 14:26:44 2026] virtiofs virtio7: completion threaded_callbacks=0 inline_requests=0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio7: HVC endpoint=0 generation=0 caps=0x0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio7: HVC completion=direct queue_accounting=0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio7: HVC foreground opcodes=31 expanded=1
+[Tue Dec  1 14:26:44 2026] virtio-pci 0000:00:0c.0: enabling device (0000 -> 0002)
+[Tue Dec  1 14:26:44 2026] virtiofs virtio8: discovered new tag: virtiofs4
+[Tue Dec  1 14:26:44 2026] virtiofs virtio8: completion threaded_callbacks=0 inline_requests=0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio8: HVC endpoint=0 generation=0 caps=0x0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio8: HVC completion=direct queue_accounting=0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio8: HVC foreground opcodes=31 expanded=1
+[Tue Dec  1 14:26:44 2026] virtio-pci 0000:00:0d.0: enabling device (0000 -> 0002)
+[Tue Dec  1 14:26:44 2026] virtiofs virtio9: discovered new tag: ROSETTA
+[Tue Dec  1 14:26:44 2026] virtiofs virtio9: completion threaded_callbacks=0 inline_requests=0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio9: HVC endpoint=0 generation=0 caps=0x0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio9: HVC completion=direct queue_accounting=0
+[Tue Dec  1 14:26:44 2026] virtiofs virtio9: HVC foreground opcodes=31 expanded=1
+[Tue Dec  1 14:26:44 2026] virtio-pci 0000:00:0e.0: enabling device (0000 -> 0002)
+[Tue Dec  1 14:26:44 2026] virtio-pci 0000:00:0f.0: enabling device (0000 -> 0002)
+[Tue Dec  1 14:26:44 2026] virtio-pci 0000:00:10.0: enabling device (0000 -> 0002)
+[Tue Dec  1 14:26:44 2026] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[Tue Dec  1 14:26:44 2026] printk: legacy console [hvc0] enabled
+[Tue Dec  1 14:26:44 2026] random: crng init done
+[Tue Dec  1 14:26:44 2026] brd: module loaded
+[Tue Dec  1 14:26:44 2026] loop: module loaded
+[Tue Dec  1 14:26:44 2026] virtio_blk virtio2: 1/0/0 default/read/poll queues
+[Tue Dec  1 14:26:44 2026] virtio_blk virtio2: [vda] 1942597632 512-byte logical blocks (995 GB/926 GiB)
+[Tue Dec  1 14:26:44 2026]  vda: vda1
+[Tue Dec  1 14:26:44 2026] virtio_blk virtio3: 1/0/0 default/read/poll queues
+[Tue Dec  1 14:26:44 2026] virtio_blk virtio3: [vdb] 1098168 512-byte logical blocks (562 MB/536 MiB)
+[Tue Dec  1 14:26:44 2026] wireguard: WireGuard 1.0.0 loaded. See www.wireguard.com for information.
+[Tue Dec  1 14:26:44 2026] wireguard: Copyright (C) 2015-2019 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.
+[Tue Dec  1 14:26:44 2026] tun: Universal TUN/TAP device driver, 1.6
+[Tue Dec  1 14:26:44 2026] PPP generic driver version 2.4.2
+[Tue Dec  1 14:26:44 2026] PPP BSD Compression module registered
+[Tue Dec  1 14:26:44 2026] PPP Deflate Compression module registered
+[Tue Dec  1 14:26:44 2026] PPP MPPE Compression module registered
+[Tue Dec  1 14:26:44 2026] NET: Registered PF_PPPOX protocol family
+[Tue Dec  1 14:26:44 2026] PPTP driver version 0.8.5
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver cdc_acm
+[Tue Dec  1 14:26:44 2026] cdc_acm: USB Abstract Control Model driver for USB modems and ISDN adapters
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver usblp
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver cdc_wdm
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver usbtmc
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver uas
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver usb-storage
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ums-alauda
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ums-cypress
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ums-datafab
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ums_eneub6250
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ums-freecom
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ums-isd200
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ums-jumpshot
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ums-karma
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ums-onetouch
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ums-realtek
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ums-sddr09
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ums-sddr55
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ums-usbat
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver usbserial_generic
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for generic
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver aircable
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for aircable
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ark3116
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for ark3116
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver belkin_sa
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Belkin / Peracom / GoHubs USB Serial Adapter
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ch341
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for ch341-uart
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver cp210x
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for cp210x
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver cyberjack
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Reiner SCT Cyberjack USB card reader
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver cypress_m8
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for DeLorme Earthmate USB
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for HID->COM RS232 Adapter
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Nokia CA-42 V2 Adapter
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver usb_debug
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for debug
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for xhci_dbc
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver digi_acceleport
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Digi 2 port USB adapter
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Digi 4 port USB adapter
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver io_edgeport
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Edgeport 2 port adapter
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Edgeport 4 port adapter
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Edgeport 8 port adapter
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for EPiC device
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver io_ti
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Edgeport TI 1 port adapter
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Edgeport TI 2 port adapter
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver empeg
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for empeg
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver f81534a_ctrl
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver f81232
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for f81232
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for f81534a
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver f81534
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Fintek F81532/F81534
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ftdi_sio
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for FTDI USB Serial Device
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver garmin_gps
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Garmin GPS usb/tty
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ipaq
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for PocketPC PDA
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ipw
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for IPWireless converter
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ir_usb
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for IR Dongle
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver iuu_phoenix
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for iuu_phoenix
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver keyspan
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Keyspan - (without firmware)
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Keyspan 1 port adapter
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Keyspan 2 port adapter
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Keyspan 4 port adapter
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver keyspan_pda
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Keyspan PDA
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Keyspan PDA - (prerenumeration)
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver kl5kusb105
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for KL5KUSB105D / PalmConnect
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver kobil_sct
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for KOBIL USB smart card terminal
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver mct_u232
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for MCT U232
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver metro_usb
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Metrologic USB to Serial
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver mos7720
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Moschip 2 port adapter
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver mos7840
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Moschip 7840/7820 USB Serial Driver
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver mxuport
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for MOXA UPort
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver navman
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for navman
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver omninet
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for ZyXEL - omni.net usb
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver opticon
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for opticon
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver option
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for GSM modem (1-port)
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver oti6858
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for oti6858
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver pl2303
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for pl2303
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver qcaux
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for qcaux
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver qcserial
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Qualcomm USB modem
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver quatech2
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Quatech 2nd gen USB to Serial Driver
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver safe_serial
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for safe_serial
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver sierra
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Sierra USB modem
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver usb_serial_simple
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for carelink
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for flashloader
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for funsoft
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for google
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for hp4x
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for kaufmann
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for libtransistor
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for moto_modem
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for motorola_tetra
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for nokia
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for novatel_gps
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for owon
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for siemens_mpi
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for suunto
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for vivopay
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for zio
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver spcp8x5
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for SPCP8x5
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ssu100
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Quatech SSU-100 USB to Serial Driver
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver symbolserial
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for symbol
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver ti_usb_3410_5052
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for TI USB 3410 1 port adapter
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for TI USB 5052 2 port adapter
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver upd78f0730
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for upd78f0730
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver visor
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Handspring Visor / Palm OS
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Sony Clie 5.0
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Sony Clie 3.5
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver wishbone_serial
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for wishbone_serial
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver whiteheat
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Connect Tech - WhiteHEAT - (prerenumeration)
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for Connect Tech - WhiteHEAT
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver xr_serial
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for xr_serial
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver xsens_mt
+[Tue Dec  1 14:26:44 2026] usbserial: USB Serial support registered for xsens_mt
+[Tue Dec  1 14:26:44 2026] vhci_hcd vhci_hcd.0: USB/IP Virtual Host Controller
+[Tue Dec  1 14:26:44 2026] vhci_hcd vhci_hcd.0: new USB bus registered, assigned bus number 1
+[Tue Dec  1 14:26:44 2026] vhci_hcd vhci_hcd.0: created sysfs vhci_hcd.0
+[Tue Dec  1 14:26:44 2026] usb usb1: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 7.00
+[Tue Dec  1 14:26:44 2026] usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[Tue Dec  1 14:26:44 2026] usb usb1: Product: USB/IP Virtual Host Controller
+[Tue Dec  1 14:26:44 2026] usb usb1: Manufacturer: Linux 7.0.14-linuxkit vhci_hcd
+[Tue Dec  1 14:26:44 2026] usb usb1: SerialNumber: vhci_hcd.0
+[Tue Dec  1 14:26:44 2026] hub 1-0:1.0: USB hub found
+[Tue Dec  1 14:26:44 2026] hub 1-0:1.0: 8 ports detected
+[Tue Dec  1 14:26:44 2026] vhci_hcd vhci_hcd.0: USB/IP Virtual Host Controller
+[Tue Dec  1 14:26:44 2026] vhci_hcd vhci_hcd.0: new USB bus registered, assigned bus number 2
+[Tue Dec  1 14:26:44 2026] usb usb2: We don't know the algorithms for LPM for this host, disabling LPM.
+[Tue Dec  1 14:26:44 2026] usb usb2: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 7.00
+[Tue Dec  1 14:26:44 2026] usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[Tue Dec  1 14:26:44 2026] usb usb2: Product: USB/IP Virtual Host Controller
+[Tue Dec  1 14:26:44 2026] usb usb2: Manufacturer: Linux 7.0.14-linuxkit vhci_hcd
+[Tue Dec  1 14:26:44 2026] usb usb2: SerialNumber: vhci_hcd.0
+[Tue Dec  1 14:26:44 2026] hub 2-0:1.0: USB hub found
+[Tue Dec  1 14:26:44 2026] hub 2-0:1.0: 8 ports detected
+[Tue Dec  1 14:26:44 2026] mousedev: PS/2 mouse device common for all mice
+[Tue Dec  1 14:26:44 2026] rtc-pl031 20050000.pl031: registered as rtc0
+[Tue Dec  1 14:26:44 2026] rtc-pl031 20050000.pl031: setting system clock to 2026-12-01T14:26:44 UTC (1796135204)
+[Tue Dec  1 14:26:44 2026] i2c_dev: i2c /dev entries driver
+[Tue Dec  1 14:26:44 2026] device-mapper: ioctl: 4.50.0-ioctl (2025-04-28) initialised: dm-devel@lists.linux.dev
+[Tue Dec  1 14:26:44 2026] usbcore: registered new interface driver usbhid
+[Tue Dec  1 14:26:44 2026] usbhid: USB HID core driver
+[Tue Dec  1 14:26:44 2026] GACT probability on
+[Tue Dec  1 14:26:44 2026] Mirror/redirect action on
+[Tue Dec  1 14:26:44 2026] Simple TC action Loaded
+[Tue Dec  1 14:26:44 2026] netem: version 1.3
+[Tue Dec  1 14:26:44 2026] u32 classifier
+[Tue Dec  1 14:26:44 2026]     Performance counters on
+[Tue Dec  1 14:26:44 2026]     input device check on
+[Tue Dec  1 14:26:44 2026]     Actions configured
+[Tue Dec  1 14:26:44 2026] xt_time: kernel timezone is -0000
+[Tue Dec  1 14:26:44 2026] IPVS: Registered protocols (TCP, UDP)
+[Tue Dec  1 14:26:44 2026] IPVS: Connection hash table configured (size=4096, memory=32Kbytes)
+[Tue Dec  1 14:26:44 2026] IPVS: Each connection entry needs 288 bytes at least
+[Tue Dec  1 14:26:44 2026] IPVS: ipvs loaded.
+[Tue Dec  1 14:26:44 2026] IPVS: [rr] scheduler registered.
+[Tue Dec  1 14:26:44 2026] IPVS: [wrr] scheduler registered.
+[Tue Dec  1 14:26:44 2026] IPVS: [sh] scheduler registered.
+[Tue Dec  1 14:26:44 2026] ipip: IPv4 and MPLS over IPv4 tunneling driver
+[Tue Dec  1 14:26:44 2026] gre: GRE over IPv4 demultiplexer driver
+[Tue Dec  1 14:26:44 2026] ip_gre: GRE over IPv4 tunneling driver
+[Tue Dec  1 14:26:44 2026] IPv4 over IPsec tunneling driver
+[Tue Dec  1 14:26:44 2026] Initializing XFRM netlink socket
+[Tue Dec  1 14:26:44 2026] NET: Registered PF_INET6 protocol family
+[Tue Dec  1 14:26:44 2026] Segment Routing with IPv6
+[Tue Dec  1 14:26:44 2026] In-situ OAM (IOAM) with IPv6
+[Tue Dec  1 14:26:44 2026] mip6: Mobile IPv6
+[Tue Dec  1 14:26:44 2026] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[Tue Dec  1 14:26:44 2026] ip6_gre: GRE over IPv6 tunneling driver
+[Tue Dec  1 14:26:44 2026] NET: Registered PF_PACKET protocol family
+[Tue Dec  1 14:26:44 2026] PFKEY is deprecated and scheduled to be removed in 2027, please contact the netdev mailing list
+[Tue Dec  1 14:26:44 2026] NET: Registered PF_KEY protocol family
+[Tue Dec  1 14:26:44 2026] Bridge firewalling registered
+[Tue Dec  1 14:26:44 2026] l2tp_core: L2TP core driver, V2.0
+[Tue Dec  1 14:26:44 2026] l2tp_ppp: PPPoL2TP kernel driver, V2.0
+[Tue Dec  1 14:26:44 2026] 8021q: 802.1Q VLAN Support v1.8
+[Tue Dec  1 14:26:44 2026] sctp: Hash tables configured (bind 256/256)
+[Tue Dec  1 14:26:44 2026] 9pnet: Installing 9P2000 support
+[Tue Dec  1 14:26:44 2026] Key type dns_resolver registered
+[Tue Dec  1 14:26:44 2026] openvswitch: Open vSwitch switching datapath
+[Tue Dec  1 14:26:44 2026] NET: Registered PF_VSOCK protocol family
+[Tue Dec  1 14:26:44 2026] mpls_gso: MPLS GSO support
+[Tue Dec  1 14:26:44 2026] registered taskstats version 1
+[Tue Dec  1 14:26:44 2026] Key type .fscrypt registered
+[Tue Dec  1 14:26:44 2026] Key type fscrypt-provisioning registered
+[Tue Dec  1 14:26:44 2026] Btrfs loaded, zoned=no, fsverity=no
+[Tue Dec  1 14:26:44 2026] Key type encrypted registered
+[Tue Dec  1 14:26:44 2026] gtp: GTP module loaded (pdp ctx size 128 bytes)
+[Tue Dec  1 14:26:44 2026] clk: Disabling unused clocks
+[Tue Dec  1 14:26:44 2026] erofs (device vdb): mounted with root inode @ nid 36.
+[Tue Dec  1 14:26:44 2026] VFS: Mounted root (erofs filesystem) readonly on device 254:16.
+[Tue Dec  1 14:26:44 2026] devtmpfs: mounted
+[Tue Dec  1 14:26:44 2026] VFS: Pivoted into new rootfs
+[Tue Dec  1 14:26:44 2026] Freeing unused kernel memory: 2304K
+[Tue Dec  1 14:26:44 2026] Run /initd as init process
+[Tue Dec  1 14:26:44 2026]   with arguments:
+[Tue Dec  1 14:26:44 2026]     /initd
+[Tue Dec  1 14:26:44 2026]   with environment:
+[Tue Dec  1 14:26:44 2026]     HOME=/
+[Tue Dec  1 14:26:44 2026]     TERM=linux
+[Tue Dec  1 14:26:44 2026]     vsyscall=emulate
+[Tue Dec  1 14:26:44 2026] netlink: 'initd-services': attribute type 4 has an invalid length.
+[Tue Dec  1 14:26:44 2026] fakeowner: loading out-of-tree module taints kernel.
+[Tue Dec  1 14:26:44 2026] grpcfuse module loaded
+[Tue Dec  1 14:26:44 2026] NOTICE: Automounting of tracing to debugfs is deprecated and will be removed in 2030
+[Tue Dec  1 14:26:44 2026] EXT4-fs (vda1): mounted filesystem 1ff5a23c-b134-41de-bdfa-bfe2beac6285 r/w with ordered data mode. Quota mode: none.
+[Tue Dec  1 14:26:44 2026] Adding 1048572k swap on /var/lib/swap.  Priority:-1 extents:9 across:1179648k 
+[Tue Dec  1 14:31:44 2026] docker0: port 1(vethcd0536f) entered blocking state
+[Tue Dec  1 14:31:44 2026] docker0: port 1(vethcd0536f) entered disabled state
+[Tue Dec  1 14:31:44 2026] vethcd0536f: entered allmulticast mode
+[Tue Dec  1 14:31:44 2026] vethcd0536f: entered promiscuous mode
+[Tue Dec  1 14:31:44 2026] eth0: renamed from veth7c211f0
+[Tue Dec  1 14:31:44 2026] docker0: port 1(vethcd0536f) entered blocking state
+[Tue Dec  1 14:31:44 2026] docker0: port 1(vethcd0536f) entered forwarding state
+[Tue Dec  1 14:31:44 2026] docker0: port 1(vethcd0536f) entered disabled state
+[Tue Dec  1 14:31:44 2026] veth7c211f0: renamed from eth0
+[Tue Dec  1 14:31:44 2026] docker0: port 1(vethcd0536f) entered disabled state
+[Tue Dec  1 14:31:44 2026] vethcd0536f (unregistering): left allmulticast mode
+[Tue Dec  1 14:31:44 2026] vethcd0536f (unregistering): left promiscuous mode
+[Tue Dec  1 14:31:44 2026] docker0: port 1(vethcd0536f) entered disabled state
+[Tue Dec  1 14:31:44 2026] docker0: port 1(vethaab7742) entered blocking state
+[Tue Dec  1 14:31:44 2026] docker0: port 1(vethaab7742) entered disabled state
+[Tue Dec  1 14:31:44 2026] vethaab7742: entered allmulticast mode
+[Tue Dec  1 14:31:44 2026] vethaab7742: entered promiscuous mode
+[Tue Dec  1 14:31:44 2026] eth0: renamed from veth9e54f48
+[Tue Dec  1 14:31:44 2026] docker0: port 1(vethaab7742) entered blocking state
+[Tue Dec  1 14:31:44 2026] docker0: port 1(vethaab7742) entered forwarding state
+[Tue Dec  1 14:31:44 2026] docker0: port 1(vethaab7742) entered disabled state
+[Tue Dec  1 14:31:44 2026] veth9e54f48: renamed from eth0
+[Tue Dec  1 14:31:44 2026] docker0: port 1(vethaab7742) entered disabled state
+[Tue Dec  1 14:31:44 2026] vethaab7742 (unregistering): left allmulticast mode
+[Tue Dec  1 14:31:44 2026] vethaab7742 (unregistering): left promiscuous mode
+[Tue Dec  1 14:31:44 2026] docker0: port 1(vethaab7742) entered disabled state
+[Tue Dec  1 14:31:49 2026] docker0: port 1(veth1d9e187) entered blocking state
+[Tue Dec  1 14:31:49 2026] docker0: port 1(veth1d9e187) entered disabled state
+[Tue Dec  1 14:31:49 2026] veth1d9e187: entered allmulticast mode
+[Tue Dec  1 14:31:49 2026] veth1d9e187: entered promiscuous mode
+[Tue Dec  1 14:31:49 2026] eth0: renamed from veth2fc1ead
+[Tue Dec  1 14:31:49 2026] docker0: port 1(veth1d9e187) entered blocking state
+[Tue Dec  1 14:31:49 2026] docker0: port 1(veth1d9e187) entered forwarding state
+[Tue Dec  1 14:31:50 2026] python3 invoked oom-killer: gfp_mask=0xcc0(GFP_KERNEL), order=0, oom_score_adj=0
+[Tue Dec  1 14:31:50 2026] CPU: 5 UID: 0 PID: 805 Comm: python3 Tainted: G           O        7.0.14-linuxkit #1 PREEMPTLAZY 
+[Tue Dec  1 14:31:50 2026] Tainted: [O]=OOT_MODULE
+[Tue Dec  1 14:31:50 2026] Call trace:
+[Tue Dec  1 14:31:50 2026]  show_stack+0x20/0x38 (C)
+[Tue Dec  1 14:31:50 2026]  dump_stack_lvl+0x60/0x80
+[Tue Dec  1 14:31:50 2026]  dump_stack+0x18/0x24
+[Tue Dec  1 14:31:50 2026]  dump_header+0x48/0x190
+[Tue Dec  1 14:31:50 2026]  oom_kill_process+0x238/0x2c8
+[Tue Dec  1 14:31:50 2026]  out_of_memory+0xe4/0x390
+[Tue Dec  1 14:31:50 2026]  mem_cgroup_out_of_memory+0x104/0x120
+[Tue Dec  1 14:31:50 2026]  try_charge_memcg+0x3a4/0x580
+[Tue Dec  1 14:31:50 2026]  charge_memcg+0x4c/0xa0
+[Tue Dec  1 14:31:50 2026]  __mem_cgroup_charge+0x3c/0x90
+[Tue Dec  1 14:31:50 2026]  __handle_mm_fault+0xc5c/0x1308
+[Tue Dec  1 14:31:50 2026]  handle_mm_fault+0xe8/0x360
+[Tue Dec  1 14:31:50 2026]  do_page_fault+0x148/0x740
+[Tue Dec  1 14:31:50 2026]  do_translation_fault+0x38/0x60
+[Tue Dec  1 14:31:50 2026]  do_mem_abort+0x48/0xa0
+[Tue Dec  1 14:31:50 2026]  el0_da+0x34/0xa0
+[Tue Dec  1 14:31:50 2026]  el0t_64_sync_handler+0xd0/0xe8
+[Tue Dec  1 14:31:50 2026]  el0t_64_sync+0x198/0x1a0
+[Tue Dec  1 14:31:50 2026] memory: usage 65536kB, limit 65536kB, failcnt 14245
+[Tue Dec  1 14:31:50 2026] swap: usage 0kB, limit 0kB, failcnt 0
+[Tue Dec  1 14:31:50 2026] Memory cgroup stats for /docker/79b87970a3fc5e0c24f1f7f0dd91341d0eb1a656e251e5f6259fdc32676809c9:
+[Tue Dec  1 14:31:50 2026] anon 66170880
+[Tue Dec  1 14:31:50 2026] file 229376
+[Tue Dec  1 14:31:50 2026] kernel 708608
+[Tue Dec  1 14:31:50 2026] kernel_stack 16384
+[Tue Dec  1 14:31:50 2026] pagetables 196608
+[Tue Dec  1 14:31:50 2026] sec_pagetables 0
+[Tue Dec  1 14:31:50 2026] percpu 26160
+[Tue Dec  1 14:31:50 2026] sock 0
+[Tue Dec  1 14:31:50 2026] vmalloc 8192
+[Tue Dec  1 14:31:50 2026] shmem 0
+[Tue Dec  1 14:31:50 2026] zswap 0
+[Tue Dec  1 14:31:50 2026] zswapped 0
+[Tue Dec  1 14:31:50 2026] file_mapped 4096
+[Tue Dec  1 14:31:50 2026] file_dirty 0
+[Tue Dec  1 14:31:50 2026] file_writeback 0
+[Tue Dec  1 14:31:50 2026] swapcached 0
+[Tue Dec  1 14:31:50 2026] anon_thp 0
+[Tue Dec  1 14:31:50 2026] file_thp 0
+[Tue Dec  1 14:31:50 2026] shmem_thp 0
+[Tue Dec  1 14:31:50 2026] inactive_anon 8208384
+[Tue Dec  1 14:31:50 2026] active_anon 57962496
+[Tue Dec  1 14:31:50 2026] inactive_file 0
+[Tue Dec  1 14:31:50 2026] active_file 225280
+[Tue Dec  1 14:31:50 2026] unevictable 0
+[Tue Dec  1 14:31:50 2026] slab_reclaimable 108384
+[Tue Dec  1 14:31:50 2026] slab_unreclaimable 345248
+[Tue Dec  1 14:31:50 2026] slab 453632
+[Tue Dec  1 14:31:50 2026] workingset_refault_anon 0
+[Tue Dec  1 14:31:50 2026] workingset_refault_file 97292
+[Tue Dec  1 14:31:50 2026] workingset_activate_anon 0
+[Tue Dec  1 14:31:50 2026] workingset_activate_file 42673
+[Tue Dec  1 14:31:50 2026] workingset_restore_anon 0
+[Tue Dec  1 14:31:50 2026] workingset_restore_file 0
+[Tue Dec  1 14:31:50 2026] workingset_nodereclaim 4533
+[Tue Dec  1 14:31:50 2026] pgdemote_kswapd 0
+[Tue Dec  1 14:31:50 2026] pgdemote_direct 0
+[Tue Dec  1 14:31:50 2026] pgdemote_khugepaged 0
+[Tue Dec  1 14:31:50 2026] pgdemote_proactive 0
+[Tue Dec  1 14:31:50 2026] pgscan 2777002
+[Tue Dec  1 14:31:50 2026] pgsteal 305257
+[Tue Dec  1 14:31:50 2026] pswpin 0
+[Tue Dec  1 14:31:50 2026] pswpout 0
+[Tue Dec  1 14:31:50 2026] pgscan_kswapd 0
+[Tue Dec  1 14:31:50 2026] pgscan_direct 2777002
+[Tue Dec  1 14:31:50 2026] pgscan_khugepaged 0
+[Tue Dec  1 14:31:50 2026] pgscan_proactive 0
+[Tue Dec  1 14:31:50 2026] pgsteal_kswapd 0
+[Tue Dec  1 14:31:50 2026] pgsteal_direct 305257
+[Tue Dec  1 14:31:50 2026] pgsteal_khugepaged 0
+[Tue Dec  1 14:31:50 2026] pgsteal_proactive 0
+[Tue Dec  1 14:31:50 2026] pgfault 18892
+[Tue Dec  1 14:31:50 2026] pgmajfault 1708
+[Tue Dec  1 14:31:50 2026] pgrefill 8
+[Tue Dec  1 14:31:50 2026] pgactivate 898411
+[Tue Dec  1 14:31:50 2026] pgdeactivate 0
+[Tue Dec  1 14:31:50 2026] pglazyfree 0
+[Tue Dec  1 14:31:50 2026] pglazyfreed 0
+[Tue Dec  1 14:31:50 2026] swpin_zero 0
+[Tue Dec  1 14:31:50 2026] swpout_zero 0
+[Tue Dec  1 14:31:50 2026] zswpin 0
+[Tue Dec  1 14:31:50 2026] zswpout 0
+[Tue Dec  1 14:31:50 2026] zswpwb 0
+[Tue Dec  1 14:31:50 2026] thp_fault_alloc 2
+[Tue Dec  1 14:31:50 2026] thp_collapse_alloc 0
+[Tue Dec  1 14:31:50 2026] thp_swpout 0
+[Tue Dec  1 14:31:50 2026] thp_swpout_fallback 0
+[Tue Dec  1 14:31:50 2026] Memory cgroup min protection 0kB -- low protection 0kB
+[Tue Dec  1 14:31:50 2026] Tasks state (memory values in pages):
+[Tue Dec  1 14:31:50 2026] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[Tue Dec  1 14:31:50 2026] [    805]     0   805    20048    16512    16155      357         0   192512        0             0 python3
+[Tue Dec  1 14:31:50 2026] oom-kill:constraint=CONSTRAINT_MEMCG,nodemask=(null),cpuset=79b87970a3fc5e0c24f1f7f0dd91341d0eb1a656e251e5f6259fdc32676809c9,mems_allowed=0,oom_memcg=/docker/79b87970a3fc5e0c24f1f7f0dd91341d0eb1a656e251e5f6259fdc32676809c9,task_memcg=/docker/79b87970a3fc5e0c24f1f7f0dd91341d0eb1a656e251e5f6259fdc32676809c9,task=python3,pid=805,uid=0
+[Tue Dec  1 14:31:50 2026] Memory cgroup out of memory: Killed process 805 (python3) total-vm:80192kB, anon-rss:64620kB, file-rss:1428kB, shmem-rss:0kB, UID:0 pgtables:188kB oom_score_adj:0
+[Tue Dec  1 14:31:50 2026] docker0: port 1(veth1d9e187) entered disabled state
+[Tue Dec  1 14:31:50 2026] veth2fc1ead: renamed from eth0
+[Tue Dec  1 14:31:50 2026] docker0: port 1(veth1d9e187) entered disabled state
+[Tue Dec  1 14:31:50 2026] veth1d9e187 (unregistering): left allmulticast mode
+[Tue Dec  1 14:31:50 2026] veth1d9e187 (unregistering): left promiscuous mode
+[Tue Dec  1 14:31:50 2026] docker0: port 1(veth1d9e187) entered disabled state
+[Tue Dec  1 14:31:50 2026] docker0: port 1(veth04b852a) entered blocking state
+[Tue Dec  1 14:31:50 2026] docker0: port 1(veth04b852a) entered disabled state
+[Tue Dec  1 14:31:50 2026] veth04b852a: entered allmulticast mode
+[Tue Dec  1 14:31:50 2026] veth04b852a: entered promiscuous mode
+[Tue Dec  1 14:31:50 2026] eth0: renamed from veth37f2206
+[Tue Dec  1 14:31:50 2026] docker0: port 1(veth04b852a) entered blocking state
+[Tue Dec  1 14:31:50 2026] docker0: port 1(veth04b852a) entered forwarding state
+[Tue Dec  1 14:31:50 2026] docker0: port 1(veth04b852a) entered disabled state
+[Tue Dec  1 14:31:50 2026] veth37f2206: renamed from eth0
+[Tue Dec  1 14:31:50 2026] docker0: port 1(veth04b852a) entered disabled state
+[Tue Dec  1 14:31:50 2026] veth04b852a (unregistering): left allmulticast mode
+[Tue Dec  1 14:31:50 2026] veth04b852a (unregistering): left promiscuous mode
+[Tue Dec  1 14:31:50 2026] docker0: port 1(veth04b852a) entered disabled state
+[Tue Dec  1 14:31:50 2026] docker0: port 1(vethc80dd83) entered blocking state
+[Tue Dec  1 14:31:50 2026] docker0: port 1(vethc80dd83) entered disabled state
+[Tue Dec  1 14:31:50 2026] vethc80dd83: entered allmulticast mode
+[Tue Dec  1 14:31:50 2026] vethc80dd83: entered promiscuous mode
+[Tue Dec  1 14:31:50 2026] eth0: renamed from veth4906ec2
+[Tue Dec  1 14:31:50 2026] docker0: port 1(vethc80dd83) entered blocking state
+[Tue Dec  1 14:31:50 2026] docker0: port 1(vethc80dd83) entered forwarding state
+[Tue Dec  1 14:31:50 2026] docker0: port 1(vethc80dd83) entered disabled state
+[Tue Dec  1 14:31:50 2026] veth4906ec2: renamed from eth0
+[Tue Dec  1 14:31:50 2026] docker0: port 1(vethc80dd83) entered disabled state
+[Tue Dec  1 14:31:50 2026] vethc80dd83 (unregistering): left allmulticast mode
+[Tue Dec  1 14:31:50 2026] vethc80dd83 (unregistering): left promiscuous mode
+[Tue Dec  1 14:31:50 2026] docker0: port 1(vethc80dd83) entered disabled state
+[Tue Dec  1 14:31:51 2026] docker0: port 1(vethe256e12) entered blocking state
+[Tue Dec  1 14:31:51 2026] docker0: port 1(vethe256e12) entered disabled state
+[Tue Dec  1 14:31:51 2026] vethe256e12: entered allmulticast mode
+[Tue Dec  1 14:31:51 2026] vethe256e12: entered promiscuous mode
+[Tue Dec  1 14:31:51 2026] eth0: renamed from veth779056c
+[Tue Dec  1 14:31:51 2026] docker0: port 1(vethe256e12) entered blocking state
+[Tue Dec  1 14:31:51 2026] docker0: port 1(vethe256e12) entered forwarding state
+[Tue Dec  1 14:31:51 2026] docker0: port 1(vethe256e12) entered disabled state
+[Tue Dec  1 14:31:51 2026] veth779056c: renamed from eth0
+[Tue Dec  1 14:31:51 2026] docker0: port 1(vethe256e12) entered disabled state
+[Tue Dec  1 14:31:51 2026] vethe256e12 (unregistering): left allmulticast mode
+[Tue Dec  1 14:31:51 2026] vethe256e12 (unregistering): left promiscuous mode
+[Tue Dec  1 14:31:51 2026] docker0: port 1(vethe256e12) entered disabled state
+[Tue Dec  1 14:31:56 2026] docker0: port 1(veth7ea6d5d) entered blocking state
+[Tue Dec  1 14:31:56 2026] docker0: port 1(veth7ea6d5d) entered disabled state
+[Tue Dec  1 14:31:56 2026] veth7ea6d5d: entered allmulticast mode
+[Tue Dec  1 14:31:56 2026] veth7ea6d5d: entered promiscuous mode
+[Tue Dec  1 14:31:56 2026] eth0: renamed from vethbcae7a2
+[Tue Dec  1 14:31:56 2026] docker0: port 1(veth7ea6d5d) entered blocking state
+[Tue Dec  1 14:31:56 2026] docker0: port 1(veth7ea6d5d) entered forwarding state
+[Tue Dec  1 14:31:56 2026] docker0: port 1(veth7ea6d5d) entered disabled state
+[Tue Dec  1 14:31:56 2026] vethbcae7a2: renamed from eth0
+[Tue Dec  1 14:31:56 2026] docker0: port 1(veth7ea6d5d) entered disabled state
+[Tue Dec  1 14:31:56 2026] veth7ea6d5d (unregistering): left allmulticast mode
+[Tue Dec  1 14:31:56 2026] veth7ea6d5d (unregistering): left promiscuous mode
+[Tue Dec  1 14:31:56 2026] docker0: port 1(veth7ea6d5d) entered disabled state
+[Tue Dec  1 14:32:07 2026] docker0: port 1(veth5706db8) entered blocking state
+[Tue Dec  1 14:32:07 2026] docker0: port 1(veth5706db8) entered disabled state
+[Tue Dec  1 14:32:07 2026] veth5706db8: entered allmulticast mode
+[Tue Dec  1 14:32:07 2026] veth5706db8: entered promiscuous mode
+[Tue Dec  1 14:32:07 2026] eth0: renamed from vethfa3df47
+[Tue Dec  1 14:32:07 2026] docker0: port 1(veth5706db8) entered blocking state
+[Tue Dec  1 14:32:07 2026] docker0: port 1(veth5706db8) entered forwarding state
+[Tue Dec  1 14:32:08 2026] docker0: port 1(veth5706db8) entered disabled state
+[Tue Dec  1 14:32:08 2026] vethfa3df47: renamed from eth0
+[Tue Dec  1 14:32:08 2026] docker0: port 1(veth5706db8) entered disabled state
+[Tue Dec  1 14:32:08 2026] veth5706db8 (unregistering): left allmulticast mode
+[Tue Dec  1 14:32:08 2026] veth5706db8 (unregistering): left promiscuous mode
+[Tue Dec  1 14:32:08 2026] docker0: port 1(veth5706db8) entered disabled state
+[Tue Dec  1 14:32:08 2026] docker0: port 1(vethe632973) entered blocking state
+[Tue Dec  1 14:32:08 2026] docker0: port 1(vethe632973) entered disabled state
+[Tue Dec  1 14:32:08 2026] vethe632973: entered allmulticast mode
+[Tue Dec  1 14:32:08 2026] vethe632973: entered promiscuous mode
+[Tue Dec  1 14:32:08 2026] eth0: renamed from vethf0ddc2b
+[Tue Dec  1 14:32:08 2026] docker0: port 1(vethe632973) entered blocking state
+[Tue Dec  1 14:32:08 2026] docker0: port 1(vethe632973) entered forwarding state
+[Tue Dec  1 14:32:08 2026] python3[1211]: unhandled exception: DABT (lower EL), ESR 0x0000000092000006, level 2 translation fault in libc.so.6[a2ed0,ffff9ca20000+19a000]
+[Tue Dec  1 14:32:08 2026] CPU: 2 UID: 0 PID: 1211 Comm: python3 Tainted: G           O        7.0.14-linuxkit #1 PREEMPTLAZY 
+[Tue Dec  1 14:32:08 2026] Tainted: [O]=OOT_MODULE
+[Tue Dec  1 14:32:08 2026] pstate: 80000000 (Nzcv daif -PAN -UAO -TCO -DIT -SSBS BTYPE=--)
+[Tue Dec  1 14:32:08 2026] pc : 0000ffff9cac2ed0
+[Tue Dec  1 14:32:08 2026] lr : 0000ffff9c447438
+[Tue Dec  1 14:32:08 2026] sp : 0000fffffc27f830
+[Tue Dec  1 14:32:08 2026] x29: 0000fffffc27f830 x28: 0000000000000010 x27: 0000000000000002
+[Tue Dec  1 14:32:08 2026] x26: 0000fffffc27f990 x25: 0000fffffc27fa48 x24: 0000fffffc27f9a0
+[Tue Dec  1 14:32:08 2026] x23: 000000000000a01c x22: 0000000000000001 x21: 0000000000005fe2
+[Tue Dec  1 14:32:08 2026] x20: 00000000ffffffff x19: 0000000000000000 x18: 0000000000000000
+[Tue Dec  1 14:32:08 2026] x17: 0000ffff9cac2ec0 x16: 0000ffff9c470048 x15: 0000000000000001
+[Tue Dec  1 14:32:08 2026] x14: 0000000000000010 x13: 0000fffffc27f830 x12: 0000fffffc27f800
+[Tue Dec  1 14:32:08 2026] x11: 00000000ffffff80 x10: 0000ffff9c457bd0 x9 : 0000ffff9cd50e60
+[Tue Dec  1 14:32:08 2026] x8 : 0000000000000018 x7 : 005e000000503c0c x6 : 0000fffffc27f850
+[Tue Dec  1 14:32:08 2026] x5 : 0000000000b8a848 x4 : 0000000000000000 x3 : 0000fffffc27f740
+[Tue Dec  1 14:32:08 2026] x2 : 0000ffff9c457bd0 x1 : 0000ffff9c457bd8 x0 : 0000000000000000
+[Tue Dec  1 14:32:08 2026] docker0: port 1(vethe632973) entered disabled state
+[Tue Dec  1 14:32:08 2026] vethf0ddc2b: renamed from eth0
+[Tue Dec  1 14:32:08 2026] docker0: port 1(vethe632973) entered disabled state
+[Tue Dec  1 14:32:08 2026] vethe632973 (unregistering): left allmulticast mode
+[Tue Dec  1 14:32:08 2026] vethe632973 (unregistering): left promiscuous mode
+[Tue Dec  1 14:32:08 2026] docker0: port 1(vethe632973) entered disabled state
+[Tue Dec  1 14:32:08 2026] docker0: port 1(vethd128ffa) entered blocking state
+[Tue Dec  1 14:32:08 2026] docker0: port 1(vethd128ffa) entered disabled state
+[Tue Dec  1 14:32:08 2026] vethd128ffa: entered allmulticast mode
+[Tue Dec  1 14:32:08 2026] vethd128ffa: entered promiscuous mode
+[Tue Dec  1 14:32:08 2026] eth0: renamed from vethcd40706
+[Tue Dec  1 14:32:08 2026] docker0: port 1(vethd128ffa) entered blocking state
+[Tue Dec  1 14:32:08 2026] docker0: port 1(vethd128ffa) entered forwarding state
+[Tue Dec  1 14:32:08 2026] docker0: port 1(vethd128ffa) entered disabled state
+[Tue Dec  1 14:32:08 2026] vethcd40706: renamed from eth0
+[Tue Dec  1 14:32:08 2026] docker0: port 1(vethd128ffa) entered disabled state
+[Tue Dec  1 14:32:08 2026] vethd128ffa (unregistering): left allmulticast mode
+[Tue Dec  1 14:32:08 2026] vethd128ffa (unregistering): left promiscuous mode
+[Tue Dec  1 14:32:08 2026] docker0: port 1(vethd128ffa) entered disabled state
+[Tue Dec  1 14:32:25 2026] docker0: port 1(vethd1d3790) entered blocking state
+[Tue Dec  1 14:32:25 2026] docker0: port 1(vethd1d3790) entered disabled state
+[Tue Dec  1 14:32:25 2026] vethd1d3790: entered allmulticast mode
+[Tue Dec  1 14:32:25 2026] vethd1d3790: entered promiscuous mode
+[Tue Dec  1 14:32:25 2026] eth0: renamed from veth64a6471
+[Tue Dec  1 14:32:25 2026] docker0: port 1(vethd1d3790) entered blocking state
+[Tue Dec  1 14:32:25 2026] docker0: port 1(vethd1d3790) entered forwarding state
+[Tue Dec  1 14:32:25 2026] docker0: port 1(vethd1d3790) entered disabled state
+[Tue Dec  1 14:32:25 2026] veth64a6471: renamed from eth0
+[Tue Dec  1 14:32:25 2026] docker0: port 1(vethd1d3790) entered disabled state
+[Tue Dec  1 14:32:25 2026] vethd1d3790 (unregistering): left allmulticast mode
+[Tue Dec  1 14:32:25 2026] vethd1d3790 (unregistering): left promiscuous mode
+[Tue Dec  1 14:32:25 2026] docker0: port 1(vethd1d3790) entered disabled state
+[Tue Dec  1 14:32:25 2026] docker0: port 1(vethe42d7c2) entered blocking state
+[Tue Dec  1 14:32:25 2026] docker0: port 1(vethe42d7c2) entered disabled state
+[Tue Dec  1 14:32:25 2026] vethe42d7c2: entered allmulticast mode
+[Tue Dec  1 14:32:25 2026] vethe42d7c2: entered promiscuous mode
+[Tue Dec  1 14:32:25 2026] eth0: renamed from veth6b96201
+[Tue Dec  1 14:32:25 2026] docker0: port 1(vethe42d7c2) entered blocking state
+[Tue Dec  1 14:32:25 2026] docker0: port 1(vethe42d7c2) entered forwarding state
